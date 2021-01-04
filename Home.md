@@ -14,8 +14,53 @@ pip3 install InquirerPy
 
 ## Basic Usage
 
+### Classic Syntax (PyInquirer)
+
+The `prompt` function takes in a list of questions and return the result.
+Each question is a dictionary, depending on the type, require slight different keys to be present,
+checkout detailed usage for explanation.
+
+Rule of thumb: each question require a `type` (type of prompt) and `message` (question to ask). For any prompt
+involving lists, a `choices` (list of available choices) key is required.
+
+Optionally provide a `name` key, `prompt` will store the result under the provided name key in the final result. If
+no `name` key is provided, the index of the question will be used.
+
+```python
+questions = [
+    {"type": "input", "message": "What's your name:", "name": "name"},
+    {
+        "type": "list",
+        "message": "What's your favourite programming language:",
+        "choices": ["Go", "Python", "Rust", "JavaScript"],
+    },
+    {"type": "confirm", "message": "Confirm?"},
+]
+result = prompt(questions)
+name = result["name"]
+fav_lang = result["1"]
+confirm = result["2"]
+```
+
+### Alternate Syntax
+
+Alternate syntax directly interact with individual prompt classes. It's more flexible, easier to customize
+and it provides IDE type hintings.
+
+```python
+from InquirerPy import inquirer
+
+name = inquirer.text(message="What's your name:").execute()
+fav_lang = inquirer.select(
+    message="What's your favourite programming language:",
+    choices=["Go", "Python", "Rust", "JavaScript"],
+).execute()
+confirm = inquirer.confirm(message="Confirm?").execute()
+```
+
 ## Detailed Usage
 
+- prompt
 - Style
 - Keybinding
 - Validator
