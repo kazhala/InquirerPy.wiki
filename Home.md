@@ -64,6 +64,7 @@ confirm = inquirer.confirm(message="Confirm?").execute()
 - Style
 - Keybinding
 - Validator
+- ENV Variables
 - Prompts
   - ConfirmPrompt
   - InputPrompt
