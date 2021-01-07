@@ -1,8 +1,8 @@
-# InquirerPy
-
 `InquirerPy` is a Python port of the infamous [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/) (A collection of common interactive command line user interfaces).
 This project is a re-implementation of the [PyInquirer](https://github.com/CITGuru/PyInquirer) project, with bug fixes of known issues, new prompts, backward compatible APIs
 as well as more customization options.
+
+![demo](https://github.com/kazhala/gif/blob/master/InquirerPy-demo.gif)
 
 ## Install
 
@@ -60,7 +60,7 @@ confirm = inquirer.confirm(message="Confirm?").execute()
 
 ## Detailed Usage
 
-- prompt
+- [prompt](https://github.com/kazhala/InquirerPy/wiki/prompt)
 - Style
 - Keybinding
 - Validator
