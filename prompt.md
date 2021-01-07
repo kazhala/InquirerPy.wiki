@@ -16,6 +16,50 @@ def prompt(
 ) -> Dict[str, Optional[Union[str, List[Any], bool]]]:
 ```
 
+![demo](https://github.com/kazhala/gif/blob/master/InquirerPy-prompt.gif)
+
+```python
+from InquirerPy import prompt
+
+def number_validation(text):
+    try:
+        int(text)
+        return True
+    except ValueError:
+        return False
+
+questions = [
+    {
+        "type": "input",
+        "message": "Enter your age:",
+        "validate": number_validation,
+        "invalid_message": "Input should be number.",
+        "default": "18",
+        "name": "age",
+        "filter": lambda result: int(result),
+        "transformer": lambda result: "Adult" if int(result) >= 18 else "Youth",
+    },
+    {
+        "type": "rawlist",
+        "message": "What drinks would you like to buy:",
+        "default": 2,
+        "choices": lambda result: ["Soda", "Cidr", "Water", "Milk"]
+        if result["age"] < 18
+        else ["Wine", "Beer"],
+        "name": "drink",
+    },
+    {
+        "type": "list",
+        "message": "Would you like a bag:",
+        "choices": ["Yes", "No"],
+        "when": lambda result: result["drink"] in {"Wine", "Beer"},
+    },
+    {"type": "confirm", "message": "Confirm?", "default": True},
+]
+
+result = prompt(questions=questions)
+```
+
 ## Parameters
 
 ### questions: List[Dict[str, Any]]
@@ -41,7 +85,7 @@ A question object is a Python dictionary consisting of the following keys:
 - filter: (Callable[[Any], Any]) Receive the user answer and do post processing before storing the result. The returned
   result will be stored into the prompt result.
 - transformer: (Callable[[str], Any]) Receive the user answer and do post processing before displaying the answer in the cli.
-  This is only visual effect, use `filter` to affect the actual result.
+  This is only visual effect, use `filter` to affect the actual result. **Note: `filter` function won't affect the answer passed into `transformer`, `transformer` actually run before the `filter` function.**
 - when: (Callable[[Dict[str, Any]], bool]) Receive the current prompt result and should return a bool determining if
   the question should be asked or skipped.
 - qmark: (str) The question mark symbol to display in the prompt. Reference [Style]() documentation
