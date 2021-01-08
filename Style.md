@@ -54,31 +54,7 @@ You will find these components as a parameter in individual prompt documentation
 | `checkbox`     | `enabled_symbol`/`disabled_symbol` |
 | `marker`       | `marker`                           |
 
-## Style
-
-### Default Style
-
-The default style is based on onedark color scheme ([reference](https://github.com/joshdick/onedark.vim/blob/master/colors/onedark.vim)).
-
-```python
-{
-    "questionmark": "#e5c07b",
-    "answer": "#61afef",
-    "input": "#98c379",
-    "question": "",
-    "instruction": "",
-    "pointer": "#61afef",
-    "checkbox": "#98c379",
-    "separator": "",
-    "skipped": "#5c6370",
-    "validator": "",
-    "marker": "#e5c07b",
-    "fuzzy_prompt": "#c678dd",
-    "fuzzy_info": "#98c379",
-    "fuzzy_border": "#4b5263",
-    "fuzzy_match": "#c678dd",
-}
-```
+## Customizing the style
 
 ### `get_style`
 
@@ -115,6 +91,30 @@ A boolean to determine if the supplied `style` parameter should be merged with t
 By default, the supplied style will overwrite the entire default style.
 
 Set to `False` if you like the default onedark style or just playing around the styling options to have the supplied `style` merge with the default `style`.
+
+### Default Style
+
+The default style is based on onedark color scheme ([reference](https://github.com/joshdick/onedark.vim/blob/master/colors/onedark.vim)).
+
+```python
+{
+    "questionmark": "#e5c07b",
+    "answer": "#61afef",
+    "input": "#98c379",
+    "question": "",
+    "instruction": "",
+    "pointer": "#61afef",
+    "checkbox": "#98c379",
+    "separator": "",
+    "skipped": "#5c6370",
+    "validator": "",
+    "marker": "#e5c07b",
+    "fuzzy_prompt": "#c678dd",
+    "fuzzy_info": "#98c379",
+    "fuzzy_border": "#4b5263",
+    "fuzzy_match": "#c678dd",
+}
+```
 
 ### Color Syntax
 
