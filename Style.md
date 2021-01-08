@@ -1,12 +1,60 @@
-This page documents the guide to customize the color and UI of the prompt.
+This page documents the guide to customize the style of the prompt.
 
-## Color
-
-### Components
+## Components
 
 ![style1](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/inquirerpy-style1.png)
 ![style2](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/inquirerpy-style2.png)
 ![style3](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/inquirerpy-style3.png)
+
+### Before answered
+
+All prompts contains at least one window with the following components. These can be supplied
+to the prompt via parameters.
+
+```
+    ? What's your name: (full name) Kevin█
+    - ----------------- ----------- -----
+    ↑      ↑                ↑         ↑
+    ↑      ↑                ↑         ↑
+  qmark message         instruction  input
+
+    ? Select prefered methods: (j/k)
+     >Pick-up
+    >>Delivery
+      ---------      ← separator
+      Drive-through
+    ↑↑
+    ↑↑
+pointer & marker
+```
+
+### After answered
+
+```
+    ? What's your name: Kevin Zhuang
+    ? Select prefered methods: ["Pick-up", "Delivery"]
+    - ------------------------ -----------------------
+    ↑      ↑                               ↑
+    ↑      ↑                               ↑
+  qmark message                          answer
+```
+
+### Style - Components Mapping
+
+The following table contains the mapping between configurable components and their style class.
+
+You will find these components as a parameter in individual prompt documentation →→→
+
+| Style class    | Components                         |
+| -------------- | ---------------------------------- |
+| `questionmark` | `qmark`                            |
+| `question`     | `message`                          |
+| `instruction`  | `instruction`                      |
+| `pointer`      | `pointer`                          |
+| `checkbox`     | `enabled_symbol`/`disabled_symbol` |
+| `marker`       | `marker`                           |
+
+## Style
 
 ### Default Style
 
@@ -32,7 +80,43 @@ The default style is based on onedark color scheme ([reference](https://github.c
 }
 ```
 
-### Syntax
+### `get_style`
+
+> Skip this section if you are coming from `PyInquirer` / using the "classic syntax" (i.e. using the `prompt` module)
+
+When using the "alternate syntax" (i.e. interacting with the `inquirer` module), each prompt class requires a `InquirerPyStyle` object instead of a dictionary. You can get
+this object by using the `get_style` method.
+
+```python
+def get_style(
+    style: Dict[str, str] = None, style_override: bool = True
+) -> InquirerPyStyle:
+```
+
+```python
+from InquirerPy import get_style
+from InquirerPy import inquirer
+
+style = get_style({"questionmark": "#ffffff", "answer": "#000000"})
+result = inquirer.confirm(message="Confirm?", style=style)
+```
+
+#### Parameters
+
+##### style: Dict[str, str]
+
+The dictionary of style classes and their colors, reference [Default Style](#default-style). If nothing is passed, the style will be resolved
+to the default style.
+
+#### style_override: bool
+
+A boolean to determine if the supplied `style` parameter should be merged with the default style or override the entire default style.
+
+By default, the supplied style will overwrite the entire default style.
+
+Set to `False` if you like the default onedark style or just playing around the styling options to have the supplied `style` merge with the default `style`.
+
+### Color Syntax
 
 Applying basic style.
 
