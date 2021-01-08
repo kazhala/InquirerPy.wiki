@@ -84,7 +84,7 @@ result = inquirer.confirm(message="Confirm?", style=style)
 The dictionary of style classes and their colors, reference [Default Style](#default-style). If nothing is passed, the style will be resolved
 to the default style.
 
-#### style_override: bool
+##### style_override: bool
 
 A boolean to determine if the supplied `style` parameter should be merged with the default style or override the entire default style.
 
