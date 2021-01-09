@@ -1,0 +1,79 @@
+If you make calls to `InquirerPy` multiples times,
+instead of passing the same parameters repeatedly, you can customized some of the common options via ENV variables.
+
+## Style
+
+### Usage
+
+```python
+from InquirerPy import prompt
+from InquirerPy import inquirer
+from InquirerPy import get_style
+
+# before
+result = prompt(questions=[{"type": "confirm", "message": "Confirm?"}], style={"questionmark": "#ffffff"})
+result = inquirer.confirm(message="Confirm?", style=get_style({"questionmark": "#ffffff"})).execute()
+
+# after
+import os
+os.environ["INQUIRERPY_STYLE_QUESTIONMARK"] = "#ffffff"
+result = prompt(questions=[{"type": "confirm", "message": "Confirm?"}])
+result = inquirer.confirm(message="Confirm?").execute()
+```
+
+### Mapping
+
+| style class  | ENV                             |
+| ------------ | ------------------------------- |
+| questionmark | `INQUIRERPY_STYLE_QUESTIONMARK` |
+| answer       | `INQUIRERPY_STYLE_ANSWER`       |
+| input        | `INQUIRERPY_STYLE_INPUT`        |
+| question     | `INQUIRERPY_STYLE_QUESTION`     |
+| instruction  | `INQUIRERPY_STYLE_INSTRUCTION`  |
+| pointer      | `INQUIRERPY_STYLE_POINTER`      |
+| checkbox     | `INQUIRERPY_STYLE_CHECKBOX`     |
+| separator    | `INQUIRERPY_STYLE_SEPARATOR`    |
+| skipped      | `INQUIRERPY_STYLE_SKIPPED`      |
+| validator    | `INQUIRERPY_STYLE_VALIDATOR`    |
+| marker       | `INQUIRERPY_STYLE_MARKER`       |
+| fuzzy_prompt | `INQUIRERPY_STYLE_FUZZY_PROMPT` |
+| fuzzy_info   | `INQUIRERPY_STYLE_FUZZY_INFO`   |
+| fuzzy_border | `INQUIRERPY_STYLE_FUZZY_BORDER` |
+| fuzzy_match  | `INQUIRERPY_STYLE_FUZZY_MATCH`  |
+
+### Priority
+
+The ENV variable takes the lease priority when resolving styles, meaning if you provide a style it will always
+override the ENV variable if same style class is styled.
+
+```sh
+style parameter -> ENV -> default style
+```
+
+## Keybinding
+
+### Usage
+
+The value in `INQUIRERPY_VI_MODE` does not matter, as long as its a string longer then 0, `InquirerPy` will
+be set to `vi_mode`.
+
+```python
+from InquirerPy import prompt
+from InquirerPy import inquirer
+
+# before
+result = prompt(questions=[{"type": "input", "message": "Name:"}], vi_mode=True)
+result = inquirer.text(message="Name:", vi_mode=True).execute()
+
+# after
+import os
+os.environ["INQUIRERPY_VI_MODE"] = "true"
+result = prompt(questions=[{"type": "input", "message": "Name:"}])
+result = inquirer.text(message="Name").execute()
+```
+
+### Mapping
+
+| editing mode | ENV                  |
+| ------------ | -------------------- |
+| vi_mode      | `INQUIRERPY_VI_MODE` |
