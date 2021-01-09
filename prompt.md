@@ -60,9 +60,9 @@ result = prompt(questions=questions)
 
 ## Parameters
 
-### questions: List[Dict[str, Any]]
+### questions: Union[List[Dict[str, Any]], Dict[str, Any]]
 
-A list of questions to ask.
+A list of questions to ask. If theres only one `question`, you can also just pass in the single `question` dictionary.
 
 #### question
 
