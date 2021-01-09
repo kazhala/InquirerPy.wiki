@@ -78,6 +78,16 @@ result = inquirer.text(message="Name").execute()
 | -------------- | -------------------- |
 | `vi_mode=True` | `INQUIRERPY_VI_MODE` |
 
+### Priority
+
+Different than style, since `vi_mode` has a default value of `False`, the ENV variable takes higher priority,
+meaning if `INQUIRERPY_VI_MODE` is present, setting `vi_mode=False` won't take effect anymore. You'll need
+to `del os.environ["INQUIRERPY_VI_MODE"]` in this case.
+
+```sh
+ENV -> param vi_mode
+```
+
 ## KeyboardInterrupt
 
 ### Usage
@@ -105,3 +115,13 @@ result = inquirer.text(message="Name").execute()
 | editing mode                     | ENV                       |
 | -------------------------------- | ------------------------- |
 | `raise_keyboard_interrupt=False` | `INQUIRERPY_NO_RAISE_KBI` |
+
+### Priority
+
+Different than style, since `raise_keyboard_interrupt` has a default value of `True`, the ENV variable takes higher priority,
+meaning if `INQUIRERPY_NO_RAISE_KBI` is present, setting `raise_keyboard_interrupt=True` won't take effect anymore. You'll need
+to `del os.environ["INQUIRERPY_NO_RAISE_KBI"]` in this case.
+
+```sh
+ENV -> param raise_keyboard_interrupt
+```
