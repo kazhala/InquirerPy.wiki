@@ -23,19 +23,6 @@
 
 </details>
 <details open>
-  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/prompt">prompt</a></summary>
-
-- [Parameters](https://github.com/kazhala/InquirerPy/wiki/prompt#parameters)
-  - [questions](https://github.com/kazhala/InquirerPy/wiki/prompt#questions-listdictstr-any)
-    - [question](https://github.com/kazhala/InquirerPy/wiki/prompt#question)
-  - [style](https://github.com/kazhala/InquirerPy/wiki/prompt#style-dictstr-str)
-  - [style_override](https://github.com/kazhala/InquirerPy/wiki/prompt#style_override-bool)
-  - [vi_mode](https://github.com/kazhala/InquirerPy/wiki/prompt#vi_mode-bool)
-  - [raise_keyboard_interrupt](https://github.com/kazhala/InquirerPy/wiki/prompt#raise_keyboard_interrupt-bool)
-  - [keybindings](https://github.com/kazhala/InquirerPy/wiki/prompt#keybindings-dictstr-listdictstr-unionstr-filterorbool)
-
-</details>
-<details open>
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/ENV">ENV</a></summary>
 
 - [Style](https://github.com/kazhala/InquirerPy/wiki/ENV#style)
@@ -50,5 +37,40 @@
   - [Usage](https://github.com/kazhala/InquirerPy/wiki/ENV#usage-2)
   - [Mapping](https://github.com/kazhala/InquirerPy/wiki/ENV#mapping-2)
   - [Priority](https://github.com/kazhala/InquirerPy/wiki/ENV#priority-2)
+
+</details>
+<details open>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Validator">Validator</a></summary>
+
+- [The `validate` parameter](https://github.com/kazhala/InquirerPy/wiki/Validator#the-validate-parameter)
+  - [validate](https://github.com/kazhala/InquirerPy/wiki/Validator#validate-unioncallablestr-bool-validator)
+    - [Invalid Message](https://github.com/kazhala/InquirerPy/wiki/Validator#invalid-message)
+    - [Validator](https://github.com/kazhala/InquirerPy/wiki/Validator#validator)
+  - [List type prompt](https://github.com/kazhala/InquirerPy/wiki/Validator#list-type-prompt)
+    - [callable `validate`](https://github.com/kazhala/InquirerPy/wiki/Validator#callable-validate)
+    - [Validator `validate`](https://github.com/kazhala/InquirerPy/wiki/Validator#validator-validate)
+- [Pre-built Validator](https://github.com/kazhala/InquirerPy/wiki/Validator#pre-built-validator)
+  - [PathValidator](https://github.com/kazhala/InquirerPy/wiki/Validator#pathvalidator)
+    - [message](https://github.com/kazhala/InquirerPy/wiki/Validator#message-str)
+  - [EmptyInputValidator](https://github.com/kazhala/InquirerPy/wiki/Validator#emptyinputvalidator)
+    - [message](https://github.com/kazhala/InquirerPy/wiki/Validator#message-str-1)
+  - [PasswordValidator](https://github.com/kazhala/InquirerPy/wiki/Validator#passwordvalidator)
+    - [length](https://github.com/kazhala/InquirerPy/wiki/Validator#length-int)
+    - [cap](https://github.com/kazhala/InquirerPy/wiki/Validator#cap-bool)
+    - [special](https://github.com/kazhala/InquirerPy/wiki/Validator#special-bool)
+    - [number](https://github.com/kazhala/InquirerPy/wiki/Validator#number-bool)
+    - [message](https://github.com/kazhala/InquirerPy/wiki/Validator#message-str-2)
+
+</details>
+<details open>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/prompt">prompt</a></summary>
+
+- [questions](https://github.com/kazhala/InquirerPy/wiki/prompt#questions-listdictstr-any)
+  - [question](https://github.com/kazhala/InquirerPy/wiki/prompt#question)
+- [style](https://github.com/kazhala/InquirerPy/wiki/prompt#style-dictstr-str)
+- [style_override](https://github.com/kazhala/InquirerPy/wiki/prompt#style_override-bool)
+- [vi_mode](https://github.com/kazhala/InquirerPy/wiki/prompt#vi_mode-bool)
+- [raise_keyboard_interrupt](https://github.com/kazhala/InquirerPy/wiki/prompt#raise_keyboard_interrupt-bool)
+- [keybindings](https://github.com/kazhala/InquirerPy/wiki/prompt#keybindings-dictstr-listdictstr-unionstr-filterorbool)
 
 </details>
