@@ -54,7 +54,7 @@ style parameter -> ENV -> default style
 
 ### Usage
 
-The value in `INQUIRERPY_VI_MODE` does not matter, as long as its a string longer then 0, `InquirerPy` will
+The value in `INQUIRERPY_VI_MODE` does not matter, as long as its a string longer than 0, `InquirerPy` will
 be set to `vi_mode`.
 
 ```python
@@ -74,6 +74,34 @@ result = inquirer.text(message="Name").execute()
 
 ### Mapping
 
-| editing mode | ENV                  |
-| ------------ | -------------------- |
-| vi_mode      | `INQUIRERPY_VI_MODE` |
+| editing mode   | ENV                  |
+| -------------- | -------------------- |
+| `vi_mode=True` | `INQUIRERPY_VI_MODE` |
+
+## KeyboardInterrupt
+
+### Usage
+
+The value in `INQUIRERPY_NO_RAISE_KBI` does not matter, as long as its a string longer than 0, `InquirerPy` will
+raise not raise when user hit `ctrl-c`.
+
+```python
+from InquirerPy import prompt
+from InquirerPy import inquirer
+
+# before
+result = prompt(questions=[{"type": "secret", "message": "Password:"}], raise_keyboard_interrupt=False)
+result = inquirer.text(message="Name:", vi_mode=True).execute(raise_keyboard_interrupt=False)
+
+# after
+import os
+os.environ["INQUIRERPY_NO_RAISE_KBI"] = "true"
+result = prompt(questions=[{"type": "secret", "message": "Password:"}])
+result = inquirer.text(message="Name").execute()
+```
+
+### Mapping
+
+| editing mode                     | ENV                       |
+| -------------------------------- | ------------------------- |
+| `raise_keyboard_interrupt=False` | `INQUIRERPY_NO_RAISE_KBI` |
