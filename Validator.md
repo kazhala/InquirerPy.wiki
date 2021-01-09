@@ -148,6 +148,10 @@ result = prompt(
 result = inquirer.filepath(message="Enter path:", validate=PathValidator())
 ```
 
+#### message: str
+
+The invalid message to display.
+
 ### EmptyInputValidator
 
 A `Validator` class to validate empty input.
@@ -165,6 +169,62 @@ result = inquirer.text(
 ).execute()
 ```
 
+#### message: str
+
+The invalid message to display.
+
 ### PasswordValidator
 
 A `Validator` class to check password compliance.
+
+```python
+from InquirerPy import prompt
+from InquirerPy import inquirer
+from InquirerPy.validator import PasswordValidator
+
+result = prompt(
+    [
+        {
+            "type": "secret",
+            "message": "New Password:",
+            "validate": PasswordValidator(
+                length=8,
+                cap=True,
+                special=True,
+                number=True,
+                message="Password does not meet compliance",
+            ),
+        }
+    ]
+)
+result = inquirer.secret(
+    message="New Password:",
+    validate=PasswordValidator(
+        length=8,
+        cap=True,
+        special=True,
+        number=True,
+        message="Password does not meet compliance",
+    ),
+).execute()
+```
+
+#### length: int
+
+Specify minimum password length.
+
+#### cap: bool
+
+Include at least a capital character.
+
+#### special: bool
+
+Include at least a special character (@$!%\*#?&).
+
+#### number: bool
+
+Include at least a number
+
+#### message: str
+
+The invalid message to display.
