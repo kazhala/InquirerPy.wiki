@@ -35,3 +35,20 @@
   - [keybindings](https://github.com/kazhala/InquirerPy/wiki/prompt#keybindings-dictstr-listdictstr-unionstr-filterorbool)
 
 </details>
+<details open>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/ENV">ENV</a></summary>
+
+- [Style](https://github.com/kazhala/InquirerPy/wiki/ENV#style)
+  - [Usage](https://github.com/kazhala/InquirerPy/wiki/ENV#usage)
+  - [Mapping](https://github.com/kazhala/InquirerPy/wiki/ENV#mapping)
+  - [Priority](https://github.com/kazhala/InquirerPy/wiki/ENV#priority)
+- [Keybinding](https://github.com/kazhala/InquirerPy/wiki/ENV#keybinding)
+  - [Usage](https://github.com/kazhala/InquirerPy/wiki/ENV#usage-1)
+  - [Mapping](https://github.com/kazhala/InquirerPy/wiki/ENV#mapping-1)
+  - [Priority](https://github.com/kazhala/InquirerPy/wiki/ENV#priority-1)
+- [KeyboardInterrupt](https://github.com/kazhala/InquirerPy/wiki/ENV#keyboardinterrupt)
+  - [Usage](https://github.com/kazhala/InquirerPy/wiki/ENV#usage-2)
+  - [Mapping](https://github.com/kazhala/InquirerPy/wiki/ENV#mapping-2)
+  - [Priority](https://github.com/kazhala/InquirerPy/wiki/ENV#priority-2)
+
+</details>
