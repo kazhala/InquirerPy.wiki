@@ -95,6 +95,8 @@ navigation `up` and `down` will replace the `emacs` keybindings to `vim`.
 All the actions/keybinding in the [Available actions and keybindings](#available-actions-and-keybindings) are customizable. Each `InquirerPy` prompt
 takes an additional parameter other than `vi_mode` called `keybindings`.
 
+**Checkout a list of available keys and their syntax [here](https://python-prompt-toolkit.readthedocs.io/en/master/pages/advanced_topics/key_bindings.html#list-of-special-keys).**
+
 ### keybindings: Dict[str, List[Dict[str, Any]]]
 
 The provided `keybindings` will be merged with the default `keybindings`, the structure of this dictionary is exactly the same as the dictionary
