@@ -63,6 +63,20 @@
 
 </details>
 <details open>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Keybinding">Keybindings</a></summary>
+
+- [Default Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#default-keybindings)
+  - [Input Buffer](https://github.com/kazhala/InquirerPy/wiki/Keybinding#input-buffer)
+  - [Available actions and keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#available-actions-and-keybindings)
+- [`vi_mode`](https://github.com/kazhala/InquirerPy/wiki/Keybinding#vi_mode)
+- [Customizing Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#customizing-keybindings)
+  - [keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#keybindings-dictstr-listdictstr-any)
+    - [filter](https://github.com/kazhala/InquirerPy/wiki/Keybinding#filter-unionfilter-bool)
+      - [bool](https://github.com/kazhala/InquirerPy/wiki/Keybinding#bool)
+      - [Filter](https://github.com/kazhala/InquirerPy/wiki/Keybinding#filter)
+
+</details>
+<details open>
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/prompt">prompt</a></summary>
 
 - [questions](https://github.com/kazhala/InquirerPy/wiki/prompt#questions-listdictstr-any)
