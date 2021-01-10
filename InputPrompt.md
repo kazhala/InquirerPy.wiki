@@ -22,7 +22,7 @@ class InputPrompt(BaseSimplePrompt):
 
 ## Example
 
-![demo](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/InquirerPy-input.gif)
+![demo](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/InquirerPy/InquirerPy-input.gif)
 
 <details>
   <summary>Class Syntax (PyInquirer)</summary>
