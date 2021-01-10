@@ -228,3 +228,34 @@ Include at least a number
 #### message: str
 
 The invalid message to display.
+
+### NumberValidator
+
+A `Validator` class to validate if input is a number.
+
+```python
+from InquirerPy import prompt
+from InquirerPy import inquirer
+from InquirerPy.validator import NumberValidator
+
+result = prompt(
+    [
+        {
+            "type": "text",
+            "message": "Age:",
+            "validate": NumberValidator(
+                message="Input should be number", float_allowed=False
+            ),
+        }
+    ]
+)
+result = inquirer.text(message="Age:", validate=NumberValidator())
+```
+
+#### message: str
+
+The invalid message to display.
+
+#### float_allowed: bool
+
+Allow float number if `True`, otherwise only integer is allowed.
