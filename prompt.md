@@ -14,6 +14,8 @@ def prompt(
 ) -> Dict[str, Optional[Union[str, List[Any], bool]]]:
 ```
 
+## Example
+
 ![demo](https://github.com/kazhala/gif/blob/master/InquirerPy-prompt.gif)
 
 ```python
@@ -58,11 +60,13 @@ questions = [
 result = prompt(questions=questions)
 ```
 
-## questions: Union[List[Dict[str, Any]], Dict[str, Any]]
+## Parameters
+
+### questions: Union[List[Dict[str, Any]], Dict[str, Any]]
 
 A list of questions to ask. If theres only one `question`, you can also just pass in the single `question` dictionary.
 
-### question
+#### question
 
 A question object is a Python dictionary consisting of the following keys:
 
@@ -91,7 +95,7 @@ Above are the basic keys that are common across all of the prompts. More advance
 
 They are available on the sidebar ⟶ ⟶ ⟶
 
-## style: Dict[str, str]
+### style: Dict[str, str]
 
 A dictionary containing the style specification of the prompt. Reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) documentation for more details.
 
@@ -117,7 +121,7 @@ Default style:
 }
 ```
 
-## style_override: bool
+### style_override: bool
 
 A boolean to determine if the entire style should be overrided when specifying the `style` parameter.
 
@@ -169,14 +173,14 @@ style = {
 }
 ```
 
-## vi_mode: bool
+### vi_mode: bool
 
 A boolean to set the keybindings to vi keybindings. This includes the up/down navigation as well as the input editing mode.
 This is mainly a shortcut for vim users to enable the vi keybindings without requiring too much customization.
 
-Advanced keybinding customization is documentated [here]().
+Advanced keybinding customization is documentated [here](https://github.com/kazhala/InquirerPy/wiki/Keybinding).
 
-## raise_keyboard_interrupt: bool
+### raise_keyboard_interrupt: bool
 
 A boolean indicating if the exception `KeyboardInterrupt` should be raised when user hit the sequence of `ctrl-c`.
 
@@ -191,11 +195,11 @@ When set to `True`:
 - the exception will be raised
 - the prompt will end
 
-## keybindings: Dict[str, List[Dict[str, Union[str, FilterOrBool]]]]
+### keybindings: Dict[str, List[Dict[str, Union[str, FilterOrBool]]]]
 
 Besides the vi_mode keybinding, you can customize the keybindings even further by specifying a dictionary mapping with the pre-defined keybindings.
 
-Reference [Keybinding]() for the detailed explanation.
+Reference [Keybinding](https://github.com/kazhala/InquirerPy/wiki/Keybinding) for the detailed explanation.
 
 Default keybindings:
 
