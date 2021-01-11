@@ -119,14 +119,14 @@ An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, referenc
 
 ### vi_mode: bool
 
-Enable `vim` keybindings for the input prompt. Its exactly the same as if you enable `vi_mode`
+Enable `vim` keybindings for the `input` prompt. Its exactly the same as if you enable `vi_mode`
 in bash/readline. Checkout [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) documentation for more information.
 
 > If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
 
 ### default: Union[str, Callable[[Dict[str, Any]], str]]
 
-Set the default value of the input buffer.
+Set the default value of the `input` prompt.
 
 When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
