@@ -152,6 +152,14 @@ result = inquirer.filepath(message="Enter path:", validate=PathValidator())
 
 The invalid message to display.
 
+#### is_file: bool
+
+Check if the input is an existing file.
+
+#### is_dir: bool
+
+Check if the input is an existing directory.
+
 ### EmptyInputValidator
 
 A `Validator` class to validate empty input.
