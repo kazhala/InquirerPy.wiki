@@ -108,7 +108,7 @@ An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, referenc
 
 ### vi_mode: bool
 
-Enable `vim` keybindings for the input prompt. Its exactly the same as if you enable `vi_mode`
+Enable `vim` keybindings for the secret prompt. Its exactly the same as if you enable `vi_mode`
 in bash/readline. Checkout [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) documentation for more information.
 
 > If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
