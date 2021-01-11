@@ -156,7 +156,7 @@ returned result but doesn't affect the visible prompt content.
 
 ```python
 result = inquirer.secret(message="Password:", default="InquirerPy")  # result = "InquirerPy"
-result = inquirer.text(
+result = inquirer.secret(
     message="Password:",
     default="Kevin Zhuang",
     filter=lambda result: result*2
