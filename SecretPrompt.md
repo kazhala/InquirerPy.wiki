@@ -25,7 +25,7 @@ class SecretPrompt(InputPrompt):
   <summary>Classic Syntax (PyInquirer)</summary>
 
 ```python
-from InquirerPy import prompt, inquirer
+from InquirerPy import prompt
 from InquirerPy.validator import PasswordValidator
 
 original_password = "InquirerPy45@"
@@ -58,7 +58,7 @@ result = prompt(questions)
   <summary>Alternate Syntax</summary>
 
 ```python
-from InquirerPy import prompt, inquirer
+from InquirerPy import inquirer
 from InquirerPy.validator import PasswordValidator
 
 original_password = "InquirerPy45@"
