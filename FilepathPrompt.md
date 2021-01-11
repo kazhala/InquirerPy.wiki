@@ -96,7 +96,7 @@ def get_message(_) -> str:
     # logic ...
     return message
 
-result = inquirer.text(message=get_message)
+result = inquirer.filepath(message=get_message)
 ```
 
 ### style: InquirerPy
