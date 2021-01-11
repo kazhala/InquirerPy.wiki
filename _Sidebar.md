@@ -68,9 +68,30 @@
 
 </details>
 <details>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/ConfirmPrompt">ConfirmPrompt</a></summary>
+
+- [Example](https://github.com/kazhala/InquirerPy/wiki/ConfirmPrompt#example)
+- [Parameters](https://github.com/kazhala/InquirerPy/wiki/ConfirmPrompt#parameters)
+
+</details>
+<details>
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/InputPrompt">InputPrompt</a></summary>
 
 - [Example](https://github.com/kazhala/InquirerPy/wiki/InputPrompt#example)
 - [Parameters](https://github.com/kazhala/InquirerPy/wiki/InputPrompt#parameters)
+
+</details>
+<details>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/SecretPrompt">SecretPrompt</a></summary>
+
+- [Example](https://github.com/kazhala/InquirerPy/wiki/SecretPrompt#example)
+- [Parameters](https://github.com/kazhala/InquirerPy/wiki/SecretPrompt#parameters)
+
+</details>
+<details>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/FilepathPrompt">FilepathPrompt</a></summary>
+
+- [Example](https://github.com/kazhala/InquirerPy/wiki/FilepathPrompt#example)
+- [Parameters](https://github.com/kazhala/InquirerPy/wiki/FilepathPrompt#parameters)
 
 </details>
