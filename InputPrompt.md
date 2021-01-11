@@ -25,7 +25,7 @@ class InputPrompt(BaseSimplePrompt):
 ![demo](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/InquirerPy/InquirerPy-input.gif)
 
 <details>
-  <summary>Class Syntax (PyInquirer)</summary>
+  <summary>Classic Syntax (PyInquirer)</summary>
 
 ```python
 from InquirerPy.resolver import prompt
@@ -197,7 +197,7 @@ A callable to filter the result. Different than the `transformer`, this affects 
 returned result but doesn't affect the visible prompt content.
 
 ```python
-result = inquirer.text( message="Name:", default="Kevin Zhuang")  # result = "Kevin Zhuang"
+result = inquirer.text(message="Name:", default="Kevin Zhuang")  # result = "Kevin Zhuang"
 result = inquirer.text(
     message="Name:",
     default="Kevin Zhuang",
