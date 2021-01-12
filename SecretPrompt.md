@@ -21,7 +21,7 @@ class SecretPrompt(InputPrompt):
 
 ![demo](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/InquirerPy/secret.gif)
 
-<details>
+<details open>
   <summary>Classic Syntax (PyInquirer)</summary>
 
 ```python
@@ -54,7 +54,7 @@ result = prompt(questions)
 
 </details>
 
-<details>
+<details open>
   <summary>Alternate Syntax</summary>
 
 ```python
