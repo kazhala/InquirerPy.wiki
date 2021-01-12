@@ -4,9 +4,9 @@ An input prompt to ask user for some secret values such as password.
 class SecretPrompt(InputPrompt):
     def __init__(
         self,
-        message: Union[str, Callable[[Dict[str, Any]], str]],
+        message: Union[str, Callable[[SessionResult], str]],
         style: InquirerPyStyle = None,
-        default: Union[str, Callable[[Dict[str, Any]], str]] = "",
+        default: Union[str, Callable[[SessionResult], str]] = "",
         qmark: str = "?",
         vi_mode: bool = False,
         validate: Union[Validator, Callable[[str], bool]] = None,
@@ -81,7 +81,7 @@ confirm = inquirer.confirm(message="Confirm?", default=True).execute()
 
 ## Parameters
 
-### message: Union[str, Callable[[Dict[str, Any]], str]]
+### message: Union[str, Callable[[SessionResult], str]]
 
 **REQUIRED**
 
@@ -113,7 +113,7 @@ in bash/readline. Checkout [Keybindings](https://github.com/kazhala/InquirerPy/w
 
 > If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
 
-### default: Union[str, Callable[[Dict[str, Any]], str]]
+### default: Union[str, Callable[[SessionResult], str]]
 
 Set the default value of the `secret` prompt.
 

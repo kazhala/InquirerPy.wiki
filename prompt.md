@@ -80,7 +80,7 @@ A question object is a Python dictionary consisting of the following keys:
   result will be stored into the prompt result.
 - transformer: (Callable[[str], Any]) Receive the user answer and do post processing before displaying the answer in the cli.
   This is only visual effect, use `filter` to affect the actual result. **Note: `filter` function won't affect the answer passed into `transformer`, `transformer` actually run before the `filter` function.**
-- when: (Callable[[Dict[str, Any]], bool]) Receive the current prompt result and should return a bool determining if
+- when: (Callable[[SessionResult], bool]) Receive the current prompt result and should return a bool determining if
   the question should be asked or skipped.
 - qmark: (str) The question mark symbol to display in the prompt. Reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) documentation
   for detailed information.

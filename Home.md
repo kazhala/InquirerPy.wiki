@@ -38,8 +38,8 @@ questions = [
 ]
 result = prompt(questions)
 name = result["name"]
-fav_lang = result["1"]
-confirm = result["2"]
+fav_lang = result[1]
+confirm = result[2]
 ```
 
 ### Alternate Syntax

@@ -4,10 +4,10 @@ An input prompt with pre-built filepath completion.
 class FilePathPrompt(InputPrompt):
     def __init__(
         self,
-        message: Union[str, Callable[[Dict[str, Any]], str]],
+        message: Union[str, Callable[[SessionResult], str]],
         style: InquirerPyStyle = None,
         vi_mode: bool = False,
-        default: Union[str, Callable[[Dict[str, Any]], str]] = "",
+        default: Union[str, Callable[[SessionResult], str]] = "",
         qmark: str = "?",
         multicolumn_complete: bool = False,
         validate: Union[Callable[[str], bool], Validator] = None,
@@ -80,7 +80,7 @@ dest_path = inquirer.filepath(
 
 ## Parameters
 
-### message: Union[str, Callable[[Dict[str, Any]], str]]
+### message: Union[str, Callable[[SessionResult], str]]
 
 **REQUIRED**
 
@@ -112,7 +112,7 @@ in bash/readline. Checkout [Keybindings](https://github.com/kazhala/InquirerPy/w
 
 > If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
 
-### default: Union[str, Callable[[Dict[str, Any]], str]]
+### default: Union[str, Callable[[SessionResult], str]]
 
 Set the default value of the `filepath` prompt.
 

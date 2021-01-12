@@ -4,7 +4,7 @@ A prompt to obtain user confirmation.
 class ConfirmPrompt(BaseSimplePrompt):
     def __init__(
         self,
-        message: Union[str, Callable[[Dict[str, Any]], str]],
+        message: Union[str, Callable[[SessionResult], str]],
         style: InquirerPyStyle = None,
         default: Union[bool, Callable[[Dict[str, Any]], bool]] = False,
         qmark: str = "?",
@@ -66,7 +66,7 @@ if service:
 
 ## Parameters
 
-### message: Union[str, Callable[[Dict[str, Any]], str]]
+### message: Union[str, Callable[[SessionResult], str]]
 
 **REQUIRED**
 
