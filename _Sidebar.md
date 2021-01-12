@@ -41,6 +41,7 @@
   - [Available actions and keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#available-actions-and-keybindings)
 - [`vi_mode`](https://github.com/kazhala/InquirerPy/wiki/Keybinding#vi_mode)
 - [Customizing Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#customizing-keybindings)
+- [Bind keys to custom functions](https://github.com/kazhala/InquirerPy/wiki/Keybinding#bind-keys-to-custom-functions)
 
 </details>
 <details>
