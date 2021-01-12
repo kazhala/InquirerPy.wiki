@@ -123,7 +123,7 @@ result = inquirer.checkbox(
 ).execute()
 ```
 
-## Pre-built Validator
+## Pre-built Validators
 
 There's a few pre-built common validator ready to use.
 
