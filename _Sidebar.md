@@ -11,34 +11,20 @@
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Style">Style</a></summary>
 
 - [Components](https://github.com/kazhala/InquirerPy/wiki/Style#components)
-  - [Before answered](https://github.com/kazhala/InquirerPy/wiki/Style#before-answered)
-  - [After answered](https://github.com/kazhala/InquirerPy/wiki/Style#after-answered)
-  - [Style - Components Mapping](https://github.com/kazhala/InquirerPy/wiki/Style#style---components-mapping)
 - [Customizing the style](https://github.com/kazhala/InquirerPy/wiki/Style#customizing-the-style)
-  - [`get_style`](https://github.com/kazhala/InquirerPy/wiki/Style#get_style)
-  - [Default Style](https://github.com/kazhala/InquirerPy/wiki/Style#default-style)
-  - [Color Syntax](https://github.com/kazhala/InquirerPy/wiki/Style#color-syntax)
-  - [Available options](https://github.com/kazhala/InquirerPy/wiki/Style#available-options)
-  - [Support](https://github.com/kazhala/InquirerPy/wiki/Style#support)
 
 </details>
 <details open>
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Validator">Validator</a></summary>
 
 - [The `validate` parameter](https://github.com/kazhala/InquirerPy/wiki/Validator#the-validate-parameter)
-- [Pre-built Validator](https://github.com/kazhala/InquirerPy/wiki/Validator#pre-built-validator)
-  - [PathValidator](https://github.com/kazhala/InquirerPy/wiki/Validator#pathvalidator)
-  - [EmptyInputValidator](https://github.com/kazhala/InquirerPy/wiki/Validator#emptyinputvalidator)
-  - [PasswordValidator](https://github.com/kazhala/InquirerPy/wiki/Validator#passwordvalidator)
-  - [NumberValidator](https://github.com/kazhala/InquirerPy/wiki/Validator#numbervalidator)
+- [Pre-built Validators](https://github.com/kazhala/InquirerPy/wiki/Validator#pre-built-validators)
 
 </details>
 <details open>
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Keybinding">Keybindings</a></summary>
 
 - [Default Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#default-keybindings)
-  - [Input Buffer](https://github.com/kazhala/InquirerPy/wiki/Keybinding#input-buffer)
-  - [Available actions and keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#available-actions-and-keybindings)
 - [`vi_mode`](https://github.com/kazhala/InquirerPy/wiki/Keybinding#vi_mode)
 - [Customizing Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#customizing-keybindings)
 - [Bind keys to custom functions](https://github.com/kazhala/InquirerPy/wiki/Keybinding#bind-keys-to-custom-functions)
@@ -48,17 +34,8 @@
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/ENV">ENV</a></summary>
 
 - [Style](https://github.com/kazhala/InquirerPy/wiki/ENV#style)
-  - [Usage](https://github.com/kazhala/InquirerPy/wiki/ENV#usage)
-  - [Mapping](https://github.com/kazhala/InquirerPy/wiki/ENV#mapping)
-  - [Priority](https://github.com/kazhala/InquirerPy/wiki/ENV#priority)
 - [Keybinding](https://github.com/kazhala/InquirerPy/wiki/ENV#keybinding)
-  - [Usage](https://github.com/kazhala/InquirerPy/wiki/ENV#usage-1)
-  - [Mapping](https://github.com/kazhala/InquirerPy/wiki/ENV#mapping-1)
-  - [Priority](https://github.com/kazhala/InquirerPy/wiki/ENV#priority-1)
 - [KeyboardInterrupt](https://github.com/kazhala/InquirerPy/wiki/ENV#keyboardinterrupt)
-  - [Usage](https://github.com/kazhala/InquirerPy/wiki/ENV#usage-2)
-  - [Mapping](https://github.com/kazhala/InquirerPy/wiki/ENV#mapping-2)
-  - [Priority](https://github.com/kazhala/InquirerPy/wiki/ENV#priority-2)
 
 </details>
 <details>
