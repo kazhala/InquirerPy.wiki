@@ -2,9 +2,9 @@ This page documents the guide to customize the style of the prompt.
 
 ## Components
 
-![style1](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/InquirerPy/inquirerpy-style1.png)
-![style2](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/InquirerPy/inquirerpy-style2.png)
-![style3](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/InquirerPy/inquirerpy-style3.png)
+![style1](https://s3-ap-southeast-2.amazonaws.com/assets.kazhala.me/InquirerPy/inquirerpy-style1.png)
+![style2](https://s3-ap-southeast-2.amazonaws.com/assets.kazhala.me/InquirerPy/inquirerpy-style2.png)
+![style3](https://s3-ap-southeast-2.amazonaws.com/assets.kazhala.me/InquirerPy/inquirerpy-style3.png)
 
 ### Before answered
 

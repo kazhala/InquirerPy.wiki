@@ -22,7 +22,7 @@ class FilePathPrompt(InputPrompt):
 
 ## Example
 
-![demo](https://kazhala-public-shit.s3-ap-southeast-2.amazonaws.com/InquirerPy/filepath.gif)
+![demo](https://s3-ap-southeast-2.amazonaws.com/assets.kazhala.me/InquirerPy/filepath.gif)
 
 <details open>
   <summary>Classic Syntax (PyInquirer)</summary>
