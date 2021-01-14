@@ -66,7 +66,7 @@ if service:
 
 ## Parameters
 
-### message: Union[Callable[[SessionResult], str], str]
+### message: `Union[Callable[[SessionResult], str], str]`
 
 **REQUIRED**
 
@@ -85,24 +85,24 @@ def get_message(_) -> str:
 result = inquirer.confirm(message=get_message)
 ```
 
-### style: InquirerPy
+### style: `InquirerPy`
 
 An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) documentation for more information.
 
 > If you are suing classic syntax (i.e. `style`), there's no need to provide this value since `prompt` already sets the style, unless you would like to apply different style for different question.
 
-### default: Union[Callable[[SessionResult], bool], bool]
+### default: `Union[Callable[[SessionResult], bool], bool]`
 
 Set the default value of the `confirm` prompt. This value should be a boolean, it will affect the UI of the prompt (`y/N` or `Y/n`). When pressing `Enter` without
 pressing `y` or `n`, the default value will be used.
 
 When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
-### qmark: str
+### qmark: `str`
 
 The question mark symbol to display in front of the question.
 
-### transformer: Callable[[str], Any]
+### transformer: `Callable[[str], Any]`
 
 A callable to transform the result. This is visual effect only, meaning it doesn't affect
 the returned result, it only changes the result displayed in the prompt.
@@ -116,7 +116,7 @@ result = inquirer.confirm(
 ).execute() # UI -> ? Confirm? True
 ```
 
-### filter: Callable[[str], Any]
+### filter: `Callable[[str], Any]`
 
 A callable to filter the result. Different than the `transformer`, this affects the actual
 returned result but doesn't affect the visible prompt content.

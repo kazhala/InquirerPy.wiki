@@ -80,7 +80,7 @@ dest_path = inquirer.filepath(
 
 ## Parameters
 
-### message: Union[Callable[[SessionResult], str], str]
+### message: `Union[Callable[[SessionResult], str], str]`
 
 **REQUIRED**
 
@@ -99,52 +99,52 @@ def get_message(_) -> str:
 result = inquirer.filepath(message=get_message)
 ```
 
-### style: InquirerPy
+### style: `InquirerPy`
 
 An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) documentation for more information.
 
 > If you are suing classic syntax (i.e. `style`), there's no need to provide this value since `prompt` already sets the style, unless you would like to apply different style for different question.
 
-### vi_mode: bool
+### vi_mode: `bool`
 
 Enable `vim` keybindings for the `filepath` prompt. Its exactly the same as if you enable `vi_mode`
 in bash/readline. Checkout [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) documentation for more information.
 
 > If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
 
-### default: Union[Callable[[SessionResult], str], str]
+### default: `Union[Callable[[SessionResult], str], str]`
 
 Set the default value of the `filepath` prompt.
 
 When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
-### qmark: str
+### qmark: `str`
 
 The question mark symbol to display in front of the question.
 
-### multicolumn_complete: bool
+### multicolumn_complete: `bool`
 
 Change the auto-completion UI to a multi column display, checkout the gif demo in [InputPrompt](https://github.com/kazhala/InquirerPy/wiki/InputPrompt#example) page.
 
-### validate: Union[Callable[[str], bool], Validator]
+### validate: `Union[Callable[[str], bool], Validator]`
 
 Provide the validator for this question. Checkout [Validator](https://github.com/kazhala/InquirerPy/wiki/Validator) documentation for full details.
 
-### invalid_message: str
+### invalid_message: `str`
 
 Configure the error message to display to the user when input does not meet compliance.
 
 If the `validate` parameter is a `Validator` instance, then skip this parameter.
 
-### only_files: bool
+### only_files: `bool`
 
 Only populate files in the auto-completion.
 
-### only_directories: bool
+### only_directories: `bool`
 
 Only populate directories in the auto-completion.
 
-### transformer: Callable[[str], Any]
+### transformer: `Callable[[str], Any]`
 
 A callable to transform the result. This is visual effect only, meaning it doesn't affect
 the returned result, it only changes the result displayed in the prompt.
@@ -163,7 +163,7 @@ result = inquirer.filepath(
 )  # UI -> ? Name: sample
 ```
 
-### filter: Callable[[str], Any]
+### filter: `Callable[[str], Any]`
 
 A callable to filter the result. Different than the `transformer`, this affects the actual
 returned result but doesn't affect the visible prompt content.
