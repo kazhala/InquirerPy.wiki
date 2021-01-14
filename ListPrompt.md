@@ -116,7 +116,7 @@ def get_message(_) -> str:
 result = inquirer.list(message=get_message, choices=[1, 2, 3]).execute()
 ```
 
-### choices: Union[Callable[[SessionResult], List[Any]], List[Any]]
+### choices: Union[List[Any], Callable[[SessionResult], List[Any]]]
 
 **REQUIRED**
 
