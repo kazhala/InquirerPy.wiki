@@ -91,7 +91,7 @@ An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, referenc
 
 > If you are suing classic syntax (i.e. `style`), there's no need to provide this value since `prompt` already sets the style, unless you would like to apply different style for different question.
 
-### default: Union[bool, Callable[[Dict[str, Any]], bool]]
+### default: Union[Callable[[SessionResult], bool], bool]
 
 Set the default value of the `confirm` prompt. This value should be a boolean, it will affect the UI of the prompt (`y/N` or `Y/n`). When pressing `Enter` without
 pressing `y` or `n`, the default value will be used.
