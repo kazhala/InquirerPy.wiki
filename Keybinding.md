@@ -216,7 +216,7 @@ keybindings = {
 # ....
 ```
 
-## Bind keys to custom functions
+## Binding Custom Functions
 
 > This is only available for `Alternate Syntax` (i.e. using `inquirer`).
 
