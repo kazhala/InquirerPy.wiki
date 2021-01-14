@@ -30,7 +30,7 @@
 - [Bind keys to custom functions](https://github.com/kazhala/InquirerPy/wiki/Keybinding#bind-keys-to-custom-functions)
 
 </details>
-<details>
+<details open>
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Misc">Misc</a></summary>
 
 - [Separator](https://github.com/kazhala/InquirerPy/wiki/Misc#separator)
