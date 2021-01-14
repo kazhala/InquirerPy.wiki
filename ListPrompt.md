@@ -97,7 +97,7 @@ if action:
 
 ## Parameters
 
-### message: Union[Callable[[SessionResult], str], str]
+### message: `Union[Callable[[SessionResult], str], str]`
 
 **REQUIRED**
 
@@ -116,7 +116,7 @@ def get_message(_) -> str:
 result = inquirer.list(message=get_message, choices=[1, 2, 3]).execute()
 ```
 
-### choices: Union[List[Any], Callable[[SessionResult], List[Any]]]
+### choices: `Union[List[Any], Callable[[SessionResult], List[Any]]]`
 
 **REQUIRED**
 
@@ -124,14 +124,14 @@ A list of choice for user to select.
 
 When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
-#### choice: Union[Any, Dict[str, Any]]
+#### choice: `Union[Any, Dict[str, Any]]`
 
 Each choice can be either any value that have a string representation (e.g. can `str(value)`), or it can be a dictionary which consists of the following keys.
 
 - name: (str) The display name of the choice, user will be able to see this value.
 - value: (Any) The value of the choice, can be different than the `name`, user will not be able to see this value.
 
-### default: Any
+### default: `Any`
 
 The default value of the prompt. This will be used to determine where the current highlighted choice is.
 
@@ -139,35 +139,35 @@ The default value should be either one of the choices or it should be one of the
 
 When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
-### style: InquirerPy
+### style: `InquirerPy`
 
 An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) documentation for more information.
 
 > If you are suing classic syntax (i.e. `style`), there's no need to provide this value since `prompt` already sets the style, unless you would like to apply different style for different question.
 
-### vi_mode: bool
+### vi_mode: `bool`
 
 Enable `vim` keybindings for the `list` prompt. It will change the up navigation from `ctrl-p/up` to `k/up` and down navigation from `ctrl-n/down` to `j/down`.
 Checkout [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) documentation for more information.
 
 > If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
 
-### qmark: str
+### qmark: `str`
 
 The question mark symbol to display in front of the question.
 
-### pointer: str
+### pointer: `str`
 
 The pointer symbol which indicates the current selected choice. Reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) for detailed information on prompt components.
 
 The default symbol is a unicode char `❯`.
 
-### instruction: str
+### instruction: `str`
 
 Optionally provide some instruction to the user such as navigation keybindings or
 how many choices they should select. This will be displayed right after the question message in the prompt.
 
-### transformer: Callable[[str], Any]
+### transformer: `Callable[[str], Any]`
 
 A callable to transform the result. This is visual effect only, meaning it doesn't affect
 the returned result, it only changes the result displayed in the prompt.
@@ -186,7 +186,7 @@ result = inquirer.list(
 ).execute()  # UI -> ? Select one: 4
 ```
 
-### filter: Callable[[str], Any]
+### filter: `Callable[[str], Any]`
 
 A callable to filter the result. Different than the `transformer`, this affects the actual
 returned result but doesn't affect the visible prompt content.
@@ -203,7 +203,7 @@ result = inquirer.list(
 ).execute()  # result = 4
 ```
 
-### height: Union[int, str]
+### height: `Union[int, str]`
 
 > Note: for a better experience, setting the `max_height` is the preferred way
 > of specifying the height. `max_height` allow the height of the prompt to be more dynamic,
@@ -247,7 +247,7 @@ result = inquirer.list(
 ).execute()
 ```
 
-### max_height: Union[int, str]
+### max_height: `Union[int, str]`
 
 This value controls the maximum height the prompt can grow. When reaching the maximum height,
 user will be able to scroll.
@@ -268,14 +268,14 @@ result = inquirer.list(
 ).execute()
 ```
 
-### multiselect
+### multiselect: `bool`
 
 Enable multiple selection of the `list` prompt. This enables the keybindings such as `tab` and `shift-tab` to select more
 choices. Visit [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) for detailed information on keybindings.
 
 Setting this value to `True` also change the result from a single value to a list of values.
 
-### marker
+### marker: `str`
 
 A symbol indicating the selected/marked choices. When a choice is selected using keybindings such as `tab` or `space`, this
 symbol will be displayed in front of the choice. Reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) for more details
@@ -283,24 +283,24 @@ on prompt components.
 
 The default symbol is an unicode `❯`.
 
-### validate: Union[Callable[[str], bool], Validator]
+### validate: `Union[Callable[[str], bool], Validator]`
 
 Provide the validator for this question. Checkout [Validator](https://github.com/kazhala/InquirerPy/wiki/Validator) documentation for full details.
 
 An effective way of using validator against a `list` prompt would be checking and enforcing the minimum choices thats required to be selected in
 a multiselect scenario.
 
-### invalid_message: str
+### invalid_message: `str`
 
 Configure the error message to display to the user when input does not meet compliance.
 
 If the `validate` parameter is a `Validator` instance, then skip this parameter.
 
-### keybindings: Dict[str, List[Dict[str, Any]]]
+### keybindings: `Dict[str, List[Dict[str, Any]]]`
 
 Provide a dictionary of custom keybindings to apply to this prompt. For more information of keybindings, reference [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) section.
 
-### show_cursor: bool
+### show_cursor: `bool`
 
 By default, `InquirerPy` will display cursor at the end of the `list` prompt. Set to `False` if you prefer
 to hide the cursor.
