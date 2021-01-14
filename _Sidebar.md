@@ -11,13 +11,13 @@
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Style">Style</a></summary>
 
 - [Components](https://github.com/kazhala/InquirerPy/wiki/Style#components)
-- [Customizing the style](https://github.com/kazhala/InquirerPy/wiki/Style#customizing-the-style)
+- [Customizing Style](https://github.com/kazhala/InquirerPy/wiki/Style#customizing-style)
 
 </details>
 <details open>
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Validator">Validator</a></summary>
 
-- [The `validate` parameter](https://github.com/kazhala/InquirerPy/wiki/Validator#the-validate-parameter)
+- [The `validate` Parameter](https://github.com/kazhala/InquirerPy/wiki/Validator#the-validate-parameter)
 - [Pre-built Validators](https://github.com/kazhala/InquirerPy/wiki/Validator#pre-built-validators)
 
 </details>
@@ -31,11 +31,11 @@
 
 </details>
 <details>
-  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/ENV">ENV</a></summary>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Misc">Misc</a></summary>
 
-- [Style](https://github.com/kazhala/InquirerPy/wiki/ENV#style)
-- [Keybinding](https://github.com/kazhala/InquirerPy/wiki/ENV#keybinding)
-- [KeyboardInterrupt](https://github.com/kazhala/InquirerPy/wiki/ENV#keyboardinterrupt)
+- [Separator](https://github.com/kazhala/InquirerPy/wiki/Misc#separator)
+- [Printing Values](https://github.com/kazhala/InquirerPy/wiki/Misc#printing-values)
+- [ENV](https://github.com/kazhala/InquirerPy/wiki/Misc#env)
 
 </details>
 <details>

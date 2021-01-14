@@ -19,7 +19,7 @@ such as `input`, `secret`, `filepath` and `fuzzy`.
 
 You can reference keybindings through `emacs` [documentation](http://ergoemacs.org/emacs/emacs_keys_basics.html).
 
-### Available actions and keybindings
+### Available Actions and Keybindings
 
 The following dictionary contains the default keybindings that applies to all list type prompts. Only
 `down` and `up` will be active at all time, other actions are only active when the list type prompt is

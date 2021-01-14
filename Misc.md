@@ -48,7 +48,7 @@ region = inquirer.select(
 
 Any string value that you want to display as the separator.
 
-## Printing values
+## Printing Values
 
 `InquirerPy` provides a useful helper function called `patched_print` which can help
 printing string to the terminal while the prompt is still running.

@@ -1,7 +1,7 @@
 All `InquirerPy` prompts accepts `Validator` to validate user input and display
 an error toolbar when the input or selection is invalid.
 
-## The `validate` parameter
+## The `validate` Parameter
 
 All prompts accepts a `validate` parameter which can be either a callable or a
 `prompt_toolkit` `Validator` instance.
@@ -63,12 +63,12 @@ class EmptyInputValidator(Validator):
             )
 ```
 
-### List type prompt
+### List Type Prompt
 
 There may be several reasons you wanna validate the input of a list type of prompt such as a `checkbox`. Using the `validate` parameter
 you can insert validation such as forcing at least X amount of checkbox is ticked or check if user didn't tick anything.
 
-#### callable `validate`
+#### Callable `validate`
 
 To maintain API compatiblility, the callable `validate` parameter still accept a parameter, but depending on whether the prompt
 includes `multiselect`, the provided value maybe a list.

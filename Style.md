@@ -6,7 +6,7 @@ This page documents the guide to customize the style of the prompt.
 ![style2](https://assets.kazhala.me/InquirerPy/inquirerpy-style2.png)
 ![style3](https://assets.kazhala.me/InquirerPy/inquirerpy-style3.png)
 
-### Before answered
+### Before Answered
 
 All prompts contains at least one window with the following components. These can be supplied
 to the prompt via parameters.
@@ -28,7 +28,7 @@ to the prompt via parameters.
 pointer & marker
 ```
 
-### After answered
+### After Answered
 
 ```
     ? What's your name: Kevin Zhuang
@@ -54,7 +54,7 @@ You will find these components as a parameter in individual prompt documentation
 | `checkbox`     | `enabled_symbol`/`disabled_symbol` |
 | `marker`       | `marker`                           |
 
-## Customizing the style
+## Customizing Style
 
 ### `get_style`
 
@@ -142,7 +142,7 @@ Adding additional styles to text.
 }
 ```
 
-### Available options
+### Available Options
 
 #### Colors
 
@@ -159,7 +159,7 @@ Adding additional styles to text.
 - `hidden`
 - `blink`
 
-##### Negative variants
+##### Negative Variants
 
 - `noblink`
 - `nobold`

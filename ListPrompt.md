@@ -131,6 +131,9 @@ Each choice can be either any value that have a string representation (e.g. can 
 - name: (str) The display name of the choice, user will be able to see this value.
 - value: (Any) The value of the choice, can be different than the `name`, user will not be able to see this value.
 
+Choice can also be a `Separator` instance, which can yields visual effect of separating groups of choices. Visit the [documentation]() on `Separator`
+for more details.
+
 ### default: `Any`
 
 The default value of the prompt. This will be used to determine where the current highlighted choice is.
