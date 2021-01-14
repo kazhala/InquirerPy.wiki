@@ -269,10 +269,10 @@ result = inquirer.list(
 
 ### multiselect
 
-Enable multiple selection of the list. This enables the keybindings such as `tab` and `shift-tab` to select more
+Enable multiple selection of the `list` prompt. This enables the keybindings such as `tab` and `shift-tab` to select more
 choices. Visit [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) for detailed information on keybindings.
 
-Setting this value to `True` also change the result from a single value to a `list` of values.
+Setting this value to `True` also change the result from a single value to a list of values.
 
 ### marker
 
@@ -285,7 +285,8 @@ The default symbol is an unicode `❯`.
 
 Provide the validator for this question. Checkout [Validator](https://github.com/kazhala/InquirerPy/wiki/Validator) documentation for full details.
 
-An effective way of using validator against a list type prompt would be checking and enforcing the minimum choices thats required to be selected.
+An effective way of using validator against a `list` prompt would be checking and enforcing the minimum choices thats required to be selected in
+a multiselect scenario.
 
 ### invalid_message: str
 
