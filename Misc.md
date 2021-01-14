@@ -1,9 +1,85 @@
+## Separator
+
+You can use a `Separator` to effectively group choices visually in the following prompts which
+involves choices:
+
+- [ListPrompt](https://github.com/kazhala/InquirerPy/wiki/ListPrompt)
+- [RawlistPrompt](https://github.com/kazhala/InquirerPy/wiki/RawlistPrompt)
+- [ExpandPrompt](https://github.com/kazhala/InquirerPy/wiki/ExpandPrompt)
+- [CheckboxPrompt](https://github.com/kazhala/InquirerPy/wiki/CheckboxPrompt)
+
+```python
+class Separator:
+    def __init__(self, line: str = 15 * "-") -> None:
+```
+
+### Example
+
+```python
+"""
+? Select regions: █
+  Sydney
+❯ Singapore
+  ---------------
+  us-east-1
+  us-east-2
+"""
+from InquirerPy import inquirer
+from InquirerPy.separator import Separator
+
+region = inquirer.select(
+    message="Select regions:",
+    choices=[
+        {"name": "Sydney", "value": "ap-southeast-2"},
+        {"name": "Singapore", "value": "ap-southeast-1"},
+        Separator(),
+        "us-east-1",
+        "us-east-2",
+    ],
+    multiselect=True,
+    transformer=lambda result: "%s region%s selected"
+    % (len(result), "s" if len(result) > 1 else ""),
+).execute()
+```
+
+### Parameters
+
+#### line: `str`
+
+Any string value that you want to display as the separator.
+
+## Printing values
+
+`InquirerPy` provides a useful helper function called `patched_print` which can help
+printing string to the terminal while the prompt is still running.
+
+Its quite limiting at the moment as it can only print values above the current prompt which
+is only useful when doing debugging. In the future, the goal is to allow values to be printed
+above an entire prompt session.
+
+The following example will print "Hello World" above the prompt when hitting `alt-b`.
+
+```python
+from InquirerPy.utils import patched_print
+from InquirerPy import inquirer
+
+prompt = inquirer.text(message="Name:")
+
+@prompt.register_kb("alt-b")
+def _(_):
+    patched_print("Hello World")
+
+name = prompt.execute()
+```
+
+## ENV
+
 If you make calls to `InquirerPy` multiples times,
 instead of passing the same parameters repeatedly, you can customized some of the common options via ENV variables.
 
-## Style
+### Style
 
-### Usage
+#### Usage
 
 ```python
 from InquirerPy import prompt
@@ -21,7 +97,7 @@ result = prompt(questions=[{"type": "confirm", "message": "Confirm?"}])
 result = inquirer.confirm(message="Confirm?").execute()
 ```
 
-### Mapping
+#### Mapping
 
 | style class  | ENV                             |
 | ------------ | ------------------------------- |
@@ -41,7 +117,7 @@ result = inquirer.confirm(message="Confirm?").execute()
 | fuzzy_border | `INQUIRERPY_STYLE_FUZZY_BORDER` |
 | fuzzy_match  | `INQUIRERPY_STYLE_FUZZY_MATCH`  |
 
-### Priority
+#### Priority
 
 The ENV variable takes the lease priority when resolving styles, meaning if you provide a style it will always
 override the ENV variable if same style class is styled.
@@ -50,9 +126,9 @@ override the ENV variable if same style class is styled.
 style parameter -> ENV -> default style
 ```
 
-## Keybinding
+### Keybinding
 
-### Usage
+#### Usage
 
 The value in `INQUIRERPY_VI_MODE` does not matter, as long as its a string longer than 0, `InquirerPy` will
 be set to `vi_mode`.
@@ -72,13 +148,13 @@ result = prompt(questions=[{"type": "input", "message": "Name:"}])
 result = inquirer.text(message="Name").execute()
 ```
 
-### Mapping
+#### Mapping
 
 | editing mode   | ENV                  |
 | -------------- | -------------------- |
 | `vi_mode=True` | `INQUIRERPY_VI_MODE` |
 
-### Priority
+#### Priority
 
 Different than style, since `vi_mode` has a default value of `False`, the ENV variable takes higher priority,
 meaning if `INQUIRERPY_VI_MODE` is present, setting `vi_mode=False` won't take effect anymore. You'll need
@@ -88,9 +164,9 @@ to `del os.environ["INQUIRERPY_VI_MODE"]` in this case.
 ENV -> param vi_mode
 ```
 
-## KeyboardInterrupt
+### KeyboardInterrupt
 
-### Usage
+#### Usage
 
 The value in `INQUIRERPY_NO_RAISE_KBI` does not matter, as long as its a string longer than 0, `InquirerPy` will
 raise not raise when user hit `ctrl-c`.
@@ -110,13 +186,13 @@ result = prompt(questions=[{"type": "secret", "message": "Password:"}])
 result = inquirer.text(message="Name").execute()
 ```
 
-### Mapping
+#### Mapping
 
 | editing mode                     | ENV                       |
 | -------------------------------- | ------------------------- |
 | `raise_keyboard_interrupt=False` | `INQUIRERPY_NO_RAISE_KBI` |
 
-### Priority
+#### Priority
 
 Different than style, since `raise_keyboard_interrupt` has a default value of `True`, the ENV variable takes higher priority,
 meaning if `INQUIRERPY_NO_RAISE_KBI` is present, setting `raise_keyboard_interrupt=True` won't take effect anymore. You'll need
