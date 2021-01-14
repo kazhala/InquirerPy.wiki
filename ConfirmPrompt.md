@@ -66,7 +66,7 @@ if service:
 
 ## Parameters
 
-### message: Union[str, Callable[[SessionResult], str]]
+### message: Union[Callable[[SessionResult], str], str]
 
 **REQUIRED**
 

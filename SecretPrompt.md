@@ -81,7 +81,7 @@ confirm = inquirer.confirm(message="Confirm?", default=True).execute()
 
 ## Parameters
 
-### message: Union[str, Callable[[SessionResult], str]]
+### message: Union[Callable[[SessionResult], str], str]
 
 **REQUIRED**
 
@@ -113,7 +113,7 @@ in bash/readline. Checkout [Keybindings](https://github.com/kazhala/InquirerPy/w
 
 > If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
 
-### default: Union[str, Callable[[SessionResult], str]]
+### default: Union[Callable[[SessionResult], str], str]
 
 Set the default value of the `secret` prompt.
 
