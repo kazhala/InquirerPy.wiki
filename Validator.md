@@ -43,7 +43,7 @@ def validator(text: str) -> bool:
 #### Invalid Message
 
 To configure the invalid message, you can provide through parameter `invalid_message`, this parameter is present in all prompts.
-Check out the example in [previous section](#The-validate-parameter)
+Check out the example in [previous section](#The-validate-parameter).
 
 #### Validator
 

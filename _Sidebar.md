@@ -27,7 +27,7 @@
 - [Default Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#default-keybindings)
 - [`vi_mode`](https://github.com/kazhala/InquirerPy/wiki/Keybinding#vi_mode)
 - [Customizing Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#customizing-keybindings)
-- [Bind keys to custom functions](https://github.com/kazhala/InquirerPy/wiki/Keybinding#bind-keys-to-custom-functions)
+- [Binding Custom Functions](https://github.com/kazhala/InquirerPy/wiki/Keybinding#binding-custom-functions)
 
 </details>
 <details open>
