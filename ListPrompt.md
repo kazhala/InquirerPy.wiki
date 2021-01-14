@@ -113,7 +113,7 @@ def get_message(_) -> str:
     # logic ...
     return message
 
-result = inquirer.list(message=get_message, choices=[1, 2, 3])
+result = inquirer.list(message=get_message, choices=[1, 2, 3]).execute()
 ```
 
 ### choices: Union[Callable[[SessionResult], List[Any]], List[Any]]
@@ -207,11 +207,12 @@ result = inquirer.list(
 
 > Note: for a better experience, setting the `max_height` is the preferred way
 > of specifying the height. `max_height` allow the height of the prompt to be more dynamic,
-> prompt will only take as much space as it needs and when reaching max_height, user will be
+> prompt will only take as much space as it needs. When reaching max_height, user will be
 > able to scroll.
 
 Set the height of the `list` prompt. This parameter can be used to control
-how much height the prompt should take.
+how much height the prompt should take. The `height` parameter will set the prompt
+height to a fixed value no matter how much space the content requires.
 
 When content is less than the height, height will be extended to the specified height even if the content doesn't require that much space
 leaving areas blank.
@@ -277,7 +278,8 @@ Setting this value to `True` also change the result from a single value to a lis
 ### marker
 
 A symbol indicating the selected/marked choices. When a choice is selected using keybindings such as `tab` or `space`, this
-symbol will be displayed in front of the choice.
+symbol will be displayed in front of the choice. Reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) for more details
+on prompt components.
 
 The default symbol is an unicode `❯`.
 

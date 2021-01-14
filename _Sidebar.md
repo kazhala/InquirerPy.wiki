@@ -73,3 +73,10 @@
 - [Parameters](https://github.com/kazhala/InquirerPy/wiki/FilepathPrompt#parameters)
 
 </details>
+<details>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/ListPrompt">ListPrompt</a></summary>
+
+- [Example](https://github.com/kazhala/InquirerPy/wiki/ListPrompt#example)
+- [Parameters](https://github.com/kazhala/InquirerPy/wiki/ListPrompt#parameters)
+
+</details>
