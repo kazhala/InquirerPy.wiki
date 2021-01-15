@@ -1,4 +1,4 @@
-A list prompt with automatic number short cut applied.
+A list prompt with automatic number shortcut applied.
 
 Each choice will have a number prepend in front of it. You can use this number
 as a shortcut key to jump to the choice or just use the normal up/down keybindings
@@ -147,11 +147,11 @@ A list of choice for user to select.
 
 When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
-#### choice: `Union[Any, Dict[str, Any]]`
+#### choice: `Union[Any, Dict[Any, Any]]`
 
 Each choice can be either any value that have a string representation (e.g. can `str(value)`), or it can be a dictionary which consists of the following keys.
 
-- name: (str) The display name of the choice, user will be able to see this value.
+- name: (Any) The display name of the choice, user will be able to see this value.
 - value: (Any) The value of the choice, can be different than the `name`, user will not be able to see this value.
 
 Choice can also be a `Separator` instance, which can yields visual effect of separating groups of choices. Visit the [documentation](https://github.com/kazhala/InquirerPy/wiki/Misc#separator) on `Separator`
@@ -161,9 +161,9 @@ for more details.
 
 The default value of the prompt. This will be used to determine where the current highlighted choice is.
 
-The default value for rawlist can be three types of value:
+The default value for `rawlist` can be three types of value:
 
-- shortcut index: (int) default value can be a integer between 1-9 and the highlighted choice will be set to that choice.
+- shortcut index: (int) default value can be an integer between 1-9 and the highlighted choice will be set to that choice.
 - choice: (Any) value can also just be a choice if the choice is not in a dictionary form.
 - chocie["value"]: (Any) if providing as a dictionary, default value should match one of the `choice["value"]`.
 
@@ -175,8 +175,9 @@ This value can change the UI appearance between the index number and choice. By 
 is `)`.
 
 ```sh
-1) choice
-2) choice
+? Question: 1█
+  1) choice1
+  2) choice2
 ```
 
 ### style: `InquirerPy`
@@ -208,7 +209,7 @@ The pointer symbol which indicates the current selected choice. Reference [Style
 The default symbol for `rawlist` is a space, meaning the pointer is not visible. Checkout the demo in [Example](#example).
 
 ```sh
-? Question:
+? Question: 2█
   1) choice1
   2) choice2
   3) choice3
@@ -316,7 +317,7 @@ result = inquirer.list(
     message="Select one:",
     choices=[1, 2, 3],
     default="2",
-    height="50%" # or just "50"
+    max_height="50%" # or just "50"
 ).execute()
 ```
 
@@ -336,7 +337,7 @@ on prompt components.
 The default symbol is an unicode `❯`.
 
 ```sh
-? Question:
+? Question: 3█
  ❯1) choice1
  ❯2) choice2
   3) choice3
@@ -361,5 +362,5 @@ Provide a dictionary of custom keybindings to apply to this prompt. For more inf
 
 ### show_cursor: `bool`
 
-By default, `InquirerPy` will display cursor at the end of the `list` prompt. Set to `False` if you prefer
+By default, `InquirerPy` will display cursor at the end of the `rawlist` prompt. Set to `False` if you prefer
 to hide the cursor.

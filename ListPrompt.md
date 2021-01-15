@@ -124,11 +124,11 @@ A list of choice for user to select.
 
 When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
-#### choice: `Union[Any, Dict[str, Any]]`
+#### choice: `Union[Any, Dict[Any, Any]]`
 
 Each choice can be either any value that have a string representation (e.g. can `str(value)`), or it can be a dictionary which consists of the following keys.
 
-- name: (str) The display name of the choice, user will be able to see this value.
+- name: (Any) The display name of the choice, user will be able to see this value.
 - value: (Any) The value of the choice, can be different than the `name`, user will not be able to see this value.
 
 Choice can also be a `Separator` instance, which can yields visual effect of separating groups of choices. Visit the [documentation](https://github.com/kazhala/InquirerPy/wiki/Misc#separator) on `Separator`
@@ -171,7 +171,7 @@ The pointer symbol which indicates the current selected choice. Reference [Style
 The default symbol is a unicode char `❯`.
 
 ```sh
-? Question:
+? Question: █
   choice1
 ❯ choice2
   choice3
@@ -279,7 +279,7 @@ result = inquirer.list(
     message="Select one:",
     choices=[1, 2, 3],
     default="2",
-    height="50%" # or just "50"
+    max_height="50%" # or just "50"
 ).execute()
 ```
 
@@ -299,7 +299,7 @@ on prompt components.
 The default symbol is an unicode `❯`.
 
 ```sh
-? Question:
+? Question: █
  ❯choice1
 ❯❯choice2
   choice3
