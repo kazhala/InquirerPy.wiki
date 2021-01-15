@@ -80,3 +80,10 @@
 - [Parameters](https://github.com/kazhala/InquirerPy/wiki/ListPrompt#parameters)
 
 </details>
+<details>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/RawlistPrompt">RawlistPrompt</a></summary>
+
+- [Example](https://github.com/kazhala/InquirerPy/wiki/RawlistPrompt#example)
+- [Parameters](https://github.com/kazhala/InquirerPy/wiki/RawlistPrompt#parameters)
+
+</details>
