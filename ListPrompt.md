@@ -131,7 +131,7 @@ Each choice can be either any value that have a string representation (e.g. can 
 - name: (str) The display name of the choice, user will be able to see this value.
 - value: (Any) The value of the choice, can be different than the `name`, user will not be able to see this value.
 
-Choice can also be a `Separator` instance, which can yields visual effect of separating groups of choices. Visit the [documentation]() on `Separator`
+Choice can also be a `Separator` instance, which can yields visual effect of separating groups of choices. Visit the [documentation](https://github.com/kazhala/InquirerPy/wiki/Misc#separator) on `Separator`
 for more details.
 
 ### default: `Any`
@@ -157,13 +157,25 @@ Checkout [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) do
 
 ### qmark: `str`
 
-The question mark symbol to display in front of the question.
+The question mark symbol to display in front of the question. By default, the qmark is `?`.
+
+```sh
+? Question1
+? Question2
+```
 
 ### pointer: `str`
 
 The pointer symbol which indicates the current selected choice. Reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) for detailed information on prompt components.
 
 The default symbol is a unicode char `❯`.
+
+```sh
+? Question:
+  choice1
+❯ choice2
+  choice3
+```
 
 ### instruction: `str`
 
@@ -259,8 +271,8 @@ The value of `max_height` can be either a `int` or a `string`. An `int` indicate
 in the terminal the prompt can take. (e.g. setting `height` to 1 will cause the prompt to only display 1 choice at a time).
 A `str` indicates a percentile in respect to the entire visible terminal.
 
-The following example will cause the `list` prompt to display all of its content unless the visible terminal is less 10 lines in which
-`9 * 0.5 - 2` is not enough to display all 3 choices.
+The following example will let the `list` prompt to display all of its content unless the visible terminal is less 10 lines in which
+`9 * 0.5 - 2` is not enough to display all 3 choices, then user will be able to scroll.
 
 ```python
 result = inquirer.list(
@@ -281,10 +293,17 @@ Setting this value to `True` also change the result from a single value to a lis
 ### marker: `str`
 
 A symbol indicating the selected/marked choices. When a choice is selected using keybindings such as `tab` or `space`, this
-symbol will be displayed in front of the choice. Reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) for more details
+symbol will be displayed between the pointer and choice. Reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) for more details
 on prompt components.
 
 The default symbol is an unicode `❯`.
+
+```sh
+? Question:
+ ❯choice1
+❯❯choice2
+  choice3
+```
 
 ### validate: `Union[Callable[[str], bool], Validator]`
 
