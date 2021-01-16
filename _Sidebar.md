@@ -34,7 +34,9 @@
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Misc">Misc</a></summary>
 
 - [Separator](https://github.com/kazhala/InquirerPy/wiki/Misc#separator)
+- [KeyboardInterrupt](https://github.com/kazhala/InquirerPy/wiki/Misc#keyboardinterrupt)
 - [Printing Values](https://github.com/kazhala/InquirerPy/wiki/Misc#printing-values)
+- [Color Print](https://github.com/kazhala/InquirerPy/wiki/Misc#color-print)
 - [ENV](https://github.com/kazhala/InquirerPy/wiki/Misc#env)
 
 </details>
