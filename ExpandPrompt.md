@@ -260,7 +260,7 @@ The instructions will therefore be `(acopmsgh)`. The `h` is always generated due
 Optionally provide some instruction to the user such as navigation keybindings or
 how many choices they should select. It will override the previous behavior.
 
-### transformer: `Callable[[str], Any]`
+### transformer: `Callable[[Any], Any]`
 
 A callable to transform the result. This is visual effect only, meaning it doesn't affect
 the returned result, it only changes the result displayed in the prompt.
@@ -284,7 +284,7 @@ result = inquirer.expand(
 ).execute()  # UI -> ? Select one: delivery
 ```
 
-### filter: `Callable[[str], Any]`
+### filter: `Callable[[Any], Any]`
 
 A callable to filter the result. Different than the `transformer`, this affects the actual
 returned result but doesn't affect the visible prompt content.
@@ -313,7 +313,7 @@ result = inquirer.expand(
 > prompt will only take as much space as it needs. When reaching max_height, user will be
 > able to scroll.
 
-Set the height of the `rawlist` prompt. This parameter can be used to control
+Set the height of the `expand` prompt. This parameter can be used to control
 how much height the prompt should take. The `height` parameter will set the prompt
 height to a fixed value no matter how much space the content requires.
 
@@ -346,7 +346,7 @@ result = inquirer.expand(
 The following example will cause the `expand` prompt to take 50% of the entire terminal.
 
 ```python
-result = inquirer.rawlist(
+result = inquirer.expand(
     message="Select one:",
     choices=[
         {"key": "d", "name": "Delivery", "value": "dl"},
@@ -371,7 +371,7 @@ The following example will let the `expand` prompt to display all of its content
 `9 * 0.5 - 2` is not enough to display all 3 choices, then user will be able to scroll.
 
 ```python
-result = inquirer.list(
+result = inquirer.expand(
     message="Select one:",
     choices=[
         {"key": "d", "name": "Delivery", "value": "dl"},

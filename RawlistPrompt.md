@@ -220,7 +220,7 @@ The default symbol for `rawlist` is a space, meaning the pointer is not visible.
 Optionally provide some instruction to the user such as navigation keybindings or
 how many choices they should select. This will be displayed right after the question message in the prompt.
 
-### transformer: `Callable[[str], Any]`
+### transformer: `Callable[[Any], Any]`
 
 A callable to transform the result. This is visual effect only, meaning it doesn't affect
 the returned result, it only changes the result displayed in the prompt.
@@ -239,7 +239,7 @@ result = inquirer.rawlist(
 ).execute()  # UI -> ? Select one: 4
 ```
 
-### filter: `Callable[[str], Any]`
+### filter: `Callable[[Any], Any]`
 
 A callable to filter the result. Different than the `transformer`, this affects the actual
 returned result but doesn't affect the visible prompt content.
@@ -313,7 +313,7 @@ The following example will let the `rawlist` prompt to display all of its conten
 `9 * 0.5 - 2` is not enough to display all 3 choices, then user will be able to scroll.
 
 ```python
-result = inquirer.list(
+result = inquirer.rawlist(
     message="Select one:",
     choices=[1, 2, 3],
     default="2",

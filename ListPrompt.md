@@ -182,7 +182,7 @@ The default symbol is a unicode char `❯`.
 Optionally provide some instruction to the user such as navigation keybindings or
 how many choices they should select. This will be displayed right after the question message in the prompt.
 
-### transformer: `Callable[[str], Any]`
+### transformer: `Callable[[Any], Any]`
 
 A callable to transform the result. This is visual effect only, meaning it doesn't affect
 the returned result, it only changes the result displayed in the prompt.
@@ -201,7 +201,7 @@ result = inquirer.list(
 ).execute()  # UI -> ? Select one: 4
 ```
 
-### filter: `Callable[[str], Any]`
+### filter: `Callable[[Any], Any]`
 
 A callable to filter the result. Different than the `transformer`, this affects the actual
 returned result but doesn't affect the visible prompt content.

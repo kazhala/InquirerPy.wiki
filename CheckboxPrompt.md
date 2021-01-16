@@ -244,7 +244,7 @@ The default value is a unicode char `⬡`.
 Optionally provide some instruction to the user such as navigation keybindings or
 how many choices they should select. This will be displayed right after the question message in the prompt.
 
-### transformer: `Callable[[str], Any]`
+### transformer: `Callable[[Any], Any]`
 
 A callable to transform the result. This is visual effect only, meaning it doesn't affect
 the returned result, it only changes the result displayed in the prompt.
@@ -263,7 +263,7 @@ result = inquirer.list(
 ).execute()  # UI -> ? Select one: 4
 ```
 
-### filter: `Callable[[str], Any]`
+### filter: `Callable[[Any], Any]`
 
 A callable to filter the result. Different than the `transformer`, this affects the actual
 returned result but doesn't affect the visible prompt content.
@@ -279,3 +279,90 @@ result = inquirer.list(
     filter=lambda result: result * 2,
 ).execute()  # result = 4
 ```
+
+### height: `Union[int, str]`
+
+> Note: for a better experience, setting the `max_height` is the preferred way
+> of specifying the height. `max_height` allow the height of the prompt to be more dynamic,
+> prompt will only take as much space as it needs. When reaching max_height, user will be
+> able to scroll.
+
+Set the height of the `checkbox` prompt. This parameter can be used to control
+how much height the prompt should take. The `height` parameter will set the prompt
+height to a fixed value no matter how much space the content requires.
+
+When content is less than the height, height will be extended to the specified height even if the content doesn't require that much space
+leaving areas blank.
+
+When content is greater than the height, user will be able to scroll through the prompt
+when navigating up/down.
+
+The value of `height` can be either a `int` or a `string`. An `int` indicates an exact value in how many lines
+in the terminal the prompt should take. (e.g. setting `height` to 1 will cause the prompt to only display 1 choice at a time).
+A `str` indicates a percentile in respect to the entire visible terminal.
+
+The following example will only display 2 choices at a time, meaning only the choice `1` and `2` will be visible.
+The choice `3` will be visible when user scroll down.
+
+```python
+result = inquirer.checkbox(
+    message="Select:",
+    choices=[1, 2, 3],
+    default="2",
+    height=2
+).execute()
+```
+
+The following example will cause the `checkbox` prompt to take 50% of the entire terminal.
+
+```python
+result = inquirer.checkbox(
+    message="Select:",
+    choices=[1, 2, 3],
+    default="2",
+    height="50%" # or just "50"
+).execute()
+```
+
+### max_height: `Union[int, str]`
+
+This value controls the maximum height the prompt can grow. When reaching the maximum height,
+user will be able to scroll.
+
+The value of `max_height` can be either a `int` or a `string`. An `int` indicates an exact value in how many lines
+in the terminal the prompt can take. (e.g. setting `height` to 1 will cause the prompt to only display 1 choice at a time).
+A `str` indicates a percentile in respect to the entire visible terminal.
+
+The following example will let the `checkbox` prompt to display all of its content unless the visible terminal is less 10 lines in which
+`9 * 0.5 - 2` is not enough to display all 3 choices, then user will be able to scroll.
+
+```python
+result = inquirer.checkbox(
+    message="Select one:",
+    choices=[1, 2, 3],
+    default="2",
+    max_height="50%" # or just "50"
+).execute()
+```
+
+### validate: `Union[Callable[[str], bool], Validator]`
+
+Provide the validator for this question. Checkout [Validator](https://github.com/kazhala/InquirerPy/wiki/Validator) documentation for full details.
+
+An effective way of using validator against a `checkbox` prompt would be checking and enforcing the minimum choices that's required to be selected in
+a multiselect scenario.
+
+### invalid_message: `str`
+
+Configure the error message to display to the user when input does not meet compliance.
+
+If the `validate` parameter is a `Validator` instance, then skip this parameter.
+
+### keybindings: `Dict[str, List[Dict[str, Any]]]`
+
+Provide a dictionary of custom keybindings to apply to this prompt. For more information of keybindings, reference [Keybinding](https://github.com/kazhala/InquirerPy/wiki/Keybinding) section.
+
+### show_cursor: `bool`
+
+By default, `InquirerPy` will display cursor at the end of the `checkbox` prompt. Set to `False` if you prefer
+to hide the cursor.
