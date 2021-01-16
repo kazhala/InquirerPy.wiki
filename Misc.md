@@ -48,9 +48,25 @@ region = inquirer.select(
 
 Any string value that you want to display as the separator.
 
+## KeyboardInterrupt
+
+`InquirerPy` will raise the exception `KeyboardInterrupt` when user hit `ctrl-c` by default.
+
+If you prefer to not raise this exception and simply just skip the question, you can do the following.
+
+```python
+from InquirerPy import prompt, inquirer
+
+# Classic Syntax (PyInquirer)
+result = prompt({"type": "input", "message": "Name:"}, raise_keyboard_interrupt=False)
+
+# Alternate Syntax
+name = inquirer.text(message="Name:").execute(raise_keyboard_interrupt=False)
+```
+
 ## Printing Values
 
-`InquirerPy` provides a useful helper function called `patched_print` which can help
+`InquirerPy` provides a helper function called `patched_print` which can help
 printing string to the terminal while the prompt is still running.
 
 Its quite limiting at the moment as it can only print values above the current prompt which
@@ -71,6 +87,45 @@ def _(_):
 
 name = prompt.execute()
 ```
+
+## Color Print
+
+`InquirerPy` provides a helper function called `color_print` which can help print colored
+messages both when the prompt is running and not running.
+
+It automatically detects if the current terminal window has a prompt running or not. If
+the prompt is running, the colored text will be printed above the prompt. Otherwise if there's
+no prompt running, the colored text will simply be outputted to the terminal window.
+
+![demo](https://assets.kazhala.me/InquirerPy/color_print.gif)
+
+```python
+from InquirerPy.utils import color_print
+from InquirerPy import inquirer
+
+prompt = inquirer.text(message="Name:")
+
+@prompt.register_kb("alt-b")
+def _(_):
+    color_print([("#e5c07b", "Hello"), ("#ffffff", "World")])
+
+name = prompt.execute()
+color_print([("class:aaa", "fooboo")], style={"aaa": "#000000"})
+```
+
+### Parameters
+
+#### formatted_text: `List[Tuple[str, str]]`
+
+The first parameter consists of an array of tuple.
+
+- 0: the first element of the tuple can be either a color (reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style#available-options)) or a class (`class:bbb`).
+  When specifying class, the `style` parameter is required.
+- 1: the second element of the tuple is the value to display
+
+#### style: `Dict[str, str]`
+
+A dictionary containing the mapping of class and color. You don't need to provide this value if the formatted_text contains color.
 
 ## ENV
 
