@@ -12,7 +12,7 @@ class ListPrompt(BaseListPrompt):
         qmark: str = "?",
         pointer: str = INQUIRERPY_POINTER_SEQUENCE,
         instruction: str = "",
-        transformer: Callable[[str], Any] = None,
+        transformer: Callable[[Any], Any] = None,
         filter: Callable[[Any], Any] = None,
         height: Union[int, str] = None,
         max_height: Union[int, str] = None,
@@ -136,24 +136,24 @@ for more details.
 
 ### default: `Any`
 
-The default value of the prompt. This will be used to determine where the current highlighted choice is.
-
-The default value should be either one of the choices or it should be one of the `choices["value"]` if choice are a dictionary.
+The default value of the prompt. This will be used to determine where the current highlighted choice is. It can be either a value or a callable.
 
 When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
-### style: `InquirerPy`
+The default value should be either one of the choices or it should be one of the `choices["value"]` if choice are a dictionary.
 
-An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) documentation for more information.
+### style: `InquirerPy`
 
 > If you are suing classic syntax (i.e. `style`), there's no need to provide this value since `prompt` already sets the style, unless you would like to apply different style for different question.
 
+An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) documentation for more information.
+
 ### vi_mode: `bool`
+
+> If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
 
 Enable `vim` keybindings for the `list` prompt. It will change the up navigation from `ctrl-p/up` to `k/up` and down navigation from `ctrl-n/down` to `j/down`.
 Checkout [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) documentation for more information.
-
-> If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
 
 ### qmark: `str`
 

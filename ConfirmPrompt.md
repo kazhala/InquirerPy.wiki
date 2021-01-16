@@ -8,8 +8,8 @@ class ConfirmPrompt(BaseSimplePrompt):
         style: InquirerPyStyle = None,
         default: Union[bool, Callable[[Dict[str, Any]], bool]] = False,
         qmark: str = "?",
-        transformer: Callable[[str], Any] = None,
-        filter: Callable[[Any], Any] = None,
+        transformer: Callable[[bool], Any] = None,
+        filter: Callable[[bool], Any] = None,
         **kwargs
     ) -> None:
 ```
@@ -102,7 +102,7 @@ When providing as a function, the current prompt session result will be provided
 
 The question mark symbol to display in front of the question.
 
-### transformer: `Callable[[str], Any]`
+### transformer: `Callable[[bool], Any]`
 
 A callable to transform the result. This is visual effect only, meaning it doesn't affect
 the returned result, it only changes the result displayed in the prompt.
@@ -116,7 +116,7 @@ result = inquirer.confirm(
 ).execute() # UI -> ? Confirm? True
 ```
 
-### filter: `Callable[[str], Any]`
+### filter: `Callable[[bool], Any]`
 
 A callable to filter the result. Different than the `transformer`, this affects the actual
 returned result but doesn't affect the visible prompt content.

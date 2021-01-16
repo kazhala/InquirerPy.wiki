@@ -17,7 +17,7 @@ class RawlistPrompt(BaseListPrompt):
         qmark: str = "?",
         pointer: str = " ",
         instruction: str = "",
-        transformer: Callable[[str], Any] = None,
+        transformer: Callable[[Any], Any] = None,
         filter: Callable[[Any], Any] = None,
         height: Union[int, str] = None,
         max_height: Union[int, str] = None,
@@ -159,15 +159,15 @@ for more details.
 
 ### default: `Any`
 
-The default value of the prompt. This will be used to determine where the current highlighted choice is.
+The default value of the prompt. This will be used to determine where the current highlighted choice is. It can be either a value or a callable
+
+When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
 The default value for `rawlist` can be three types of value:
 
 - shortcut index: (int) default value can be an integer between 1-9 and the highlighted choice will be set to that choice.
 - choice: (Any) value can also just be a choice if the choice is not in a dictionary form.
 - chocie["value"]: (Any) if providing as a dictionary, default value should match one of the `choice["value"]`.
-
-When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
 ### separator: `str`
 
@@ -182,16 +182,16 @@ is `)`.
 
 ### style: `InquirerPy`
 
-An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) documentation for more information.
-
 > If you are suing classic syntax (i.e. `style`), there's no need to provide this value since `prompt` already sets the style, unless you would like to apply different style for different question.
+
+An `InquirerPyStyle` instance. Use `get_style` to retrieve an instance, reference [Style](https://github.com/kazhala/InquirerPy/wiki/Style) documentation for more information.
 
 ### vi_mode: `bool`
 
+> If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
+
 Enable `vim` keybindings for the `rawlist` prompt. It will change the up navigation from `ctrl-p/up` to `k/up` and down navigation from `ctrl-n/down` to `j/down`.
 Checkout [Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding) documentation for more information.
-
-> If you are suing classic syntax (i.e. `prompt`), there's no need to provide this value since `prompt` already sets sets this value, unless you would like to apply `vi_mode` to specific questions.
 
 ### qmark: `str`
 

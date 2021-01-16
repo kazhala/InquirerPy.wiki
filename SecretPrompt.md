@@ -12,7 +12,7 @@ class SecretPrompt(InputPrompt):
         validate: Union[Validator, Callable[[str], bool]] = None,
         invalid_message: str = "Invalid input",
         transformer: Callable[[str], Any] = None,
-        filter: Callable[[Any], Any] = None,
+        filter: Callable[[str], Any] = None,
         **kwargs
     ) -> None:
 ```

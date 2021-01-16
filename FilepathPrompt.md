@@ -15,7 +15,7 @@ class FilePathPrompt(InputPrompt):
         only_directories: bool = False,
         only_files: bool = False,
         transformer: Callable[[str], Any] = None,
-        filter: Callable[[Any], Any] = None,
+        filter: Callable[[str], Any] = None,
         **kwargs,
     ) -> None:
 ```
