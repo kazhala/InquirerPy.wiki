@@ -94,3 +94,10 @@
 - [Parameters](https://github.com/kazhala/InquirerPy/wiki/ExpandPrompt#parameters)
 
 </details>
+<details>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/CheckboxPrompt">CheckboxPrompt</a></summary>
+
+- [Example](https://github.com/kazhala/InquirerPy/wiki/CheckboxPrompt#example)
+- [Parameters](https://github.com/kazhala/InquirerPy/wiki/CheckboxPrompt#parameters)
+
+</details>
