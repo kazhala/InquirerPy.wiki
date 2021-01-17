@@ -103,3 +103,10 @@
 - [Parameters](https://github.com/kazhala/InquirerPy/wiki/CheckboxPrompt#parameters)
 
 </details>
+<details>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/FuzzyPrompt">FuzzyPrompt</a></summary>
+
+- [Example](https://github.com/kazhala/InquirerPy/wiki/FuzzyPrompt#example)
+- [Parameters](https://github.com/kazhala/InquirerPy/wiki/FuzzyPrompt#parameters)
+
+</details>
