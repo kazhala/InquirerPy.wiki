@@ -143,7 +143,7 @@ result = inquirer.rawlist(message=get_message, choices=[1, 2, 3]).execute()
 
 **REQUIRED**
 
-A list of choice for user to select.
+A list of choices for user to select.
 
 When providing as a function, the current prompt session result will be provided as a parameter. If you are using the alternate syntax (i.e. `inquirer`), put a dummy parameter (`_`) in your function.
 
@@ -222,10 +222,14 @@ how many choices they should select. This will be displayed right after the ques
 
 ### transformer: `Callable[[Any], Any]`
 
+> Note: `filter` function won't affect the answer passed into `transformer`, `filter` will manipulate the `choice["value"]` while
+> the `transformer` function will manipulate the `choice["name"]`.
+
 A callable to transform the result. This is visual effect only, meaning it doesn't affect
 the returned result, it only changes the result displayed in the prompt.
 
-**Note: `filter` function won't affect the answer passed into `transformer`, `transformer` actually run before the `filter` function.**
+The value provided to the transformer is name of a choice (`choice["name"]`) or a list of name of the choices. This means
+that the value may be string even if the choices only consists of other types. Reference the following example.
 
 ```python
 result = inquirer.rawlist(
@@ -234,8 +238,8 @@ result = inquirer.rawlist(
 result = inquirer.rawlist(
     message="Select one:",
     choices=[1, 2, 3],
-    default="2",
-    transformer=lambda result: result * 2,
+    default=2,
+    transformer=lambda result: int(result) * 2,
 ).execute()  # UI -> ? Select one: 4
 ```
 
@@ -244,6 +248,8 @@ result = inquirer.rawlist(
 A callable to filter the result. Different than the `transformer`, this affects the actual
 returned result but doesn't affect the visible prompt content.
 
+The value provided to the filter is the value of a choice (`choice["value"]`) or a list of value of the choices.
+
 ```python
 result = inquirer.rawlist(
     message="Select one:", choices=[1, 2, 3], default=2
@@ -251,7 +257,7 @@ result = inquirer.rawlist(
 result = inquirer.rawlist(
     message="Select one:",
     choices=[1, 2, 3],
-    default="2",
+    default=2,
     filter=lambda result: result * 2,
 ).execute()  # result = 4
 ```
@@ -284,7 +290,7 @@ The choice `3` will be visible when user scroll down.
 result = inquirer.rawlist(
     message="Select one:",
     choices=[1, 2, 3],
-    default="2",
+    default=2,
     height=2
 ).execute()
 ```
@@ -295,12 +301,14 @@ The following example will cause the `rawlist` prompt to take 50% of the entire 
 result = inquirer.rawlist(
     message="Select one:",
     choices=[1, 2, 3],
-    default="2",
+    default=2,
     height="50%" # or just "50"
 ).execute()
 ```
 
 ### max_height: `Union[int, str]`
+
+> The default max_height for all prompt is "60%" if both height and max_height is not provided.
 
 This value controls the maximum height the prompt can grow. When reaching the maximum height,
 user will be able to scroll.
@@ -316,7 +324,7 @@ The following example will let the `rawlist` prompt to display all of its conten
 result = inquirer.rawlist(
     message="Select one:",
     choices=[1, 2, 3],
-    default="2",
+    default=2,
     max_height="50%" # or just "50"
 ).execute()
 ```
