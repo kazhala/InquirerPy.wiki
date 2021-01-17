@@ -22,7 +22,7 @@
 
 </details>
 <details open>
-  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Keybinding">Keybindings</a></summary>
+  <summary><a href="https://github.com/kazhala/InquirerPy/wiki/Keybinding">Keybinding</a></summary>
 
 - [Default Keybindings](https://github.com/kazhala/InquirerPy/wiki/Keybinding#default-keybindings)
 - [`vi_mode`](https://github.com/kazhala/InquirerPy/wiki/Keybinding#vi_mode)
@@ -40,6 +40,9 @@
 - [ENV](https://github.com/kazhala/InquirerPy/wiki/Misc#env)
 
 </details>
+
+**Prompts**
+
 <details>
   <summary><a href="https://github.com/kazhala/InquirerPy/wiki/prompt">prompt</a></summary>
 

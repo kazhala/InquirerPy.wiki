@@ -1,4 +1,4 @@
-`InquirerPy` is a Python port of the infamous [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/) (A collection of common interactive command line user interfaces).
+`InquirerPy` is a Python port of the famous [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/) (A collection of common interactive command line user interfaces).
 This project is a re-implementation of the [PyInquirer](https://github.com/CITGuru/PyInquirer) project, with bug fixes of known issues, new prompts, backward compatible APIs
 as well as more customization options.
 
@@ -60,21 +60,23 @@ confirm = inquirer.confirm(message="Confirm?").execute()
 
 ## Detailed Usage
 
+- [Style](https://github.com/kazhala/InquirerPy/wiki/Style)
+- [Validator](https://github.com/kazhala/InquirerPy/wiki/Validator)
+- [Keybinding](https://github.com/kazhala/InquirerPy/wiki/Keybinding)
+- [Misc](https://github.com/kazhala/InquirerPy/wiki/Misc)
+
+### Prompts
+
 - [prompt](https://github.com/kazhala/InquirerPy/wiki/prompt)
-- Style
-- Keybinding
-- Validator
-- ENV Variables
-- Prompts
-  - ConfirmPrompt
-  - InputPrompt
-  - SecretPrompt
-  - FilepathPrompt
-  - ListPrompt
-  - RawlistPrompt
-  - ExpandPrompt
-  - CheckboxPrompt
-  - FuzzyPrompt
+- [ConfirmPrompt](https://github.com/kazhala/InquirerPy/wiki/ConfirmPrompt)
+- [InputPrompt](https://github.com/kazhala/InquirerPy/wiki/InputPrompt)
+- [SecretPrompt](https://github.com/kazhala/InquirerPy/wiki/SecretPrompt)
+- [FilepathPrompt](https://github.com/kazhala/InquirerPy/wiki/FilepathPrompt)
+- [ListPrompt](https://github.com/kazhala/InquirerPy/wiki/ListPrompt)
+- [RawlistPrompt](https://github.com/kazhala/InquirerPy/wiki/RawlistPrompt)
+- [ExpandPrompt](https://github.com/kazhala/InquirerPy/wiki/ExpandPrompt)
+- [CheckboxPrompt](https://github.com/kazhala/InquirerPy/wiki/CheckboxPrompt)
+- [FuzzyPrompt](https://github.com/kazhala/InquirerPy/wiki/FuzzyPrompt)
 
 Above links are also available on the sidebar ⟶ ⟶ ⟶
 
