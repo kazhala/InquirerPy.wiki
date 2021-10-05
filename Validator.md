@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 All `InquirerPy` prompts accepts `Validator` to validate user input and display
 an error toolbar when the input or selection is invalid.
 
