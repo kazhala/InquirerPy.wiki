@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 A basic list prompt which let user select choice(s).
 
 ```python
