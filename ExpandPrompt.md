@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 A list prompt with 2 sets of UIs, compact and expanded.
 
 The prompt will reveal itself in a compact state but can be expanded
