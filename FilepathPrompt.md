@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 An input prompt with pre-built filepath completion.
 
 ```python
