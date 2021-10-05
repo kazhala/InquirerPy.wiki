@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 This page documents the guide to customize the style of the prompt.
 
 ## Components
