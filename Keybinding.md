@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 One of the issues `PyInquirer` was facing is the lack of keybinding customization,
 especially the highly requested `vim` navigation. `InquirerPy` offers a parameter
 `vi_mode` which will automatically apply `vim` keybindings to input buffer as well
