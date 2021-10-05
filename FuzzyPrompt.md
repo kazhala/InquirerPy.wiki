@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 A list prompt with fuzzy search capabilities.
 
 The `fuzzy` prompt can perform relatively well until the choices count reach about 300k.
