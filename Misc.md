@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 ## Separator
 
 You can use a `Separator` to effectively group choices visually in the following prompts which
