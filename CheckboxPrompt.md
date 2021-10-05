@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 A list prompt with checkbox display.
 
 How does it different from other list prompts with `multiselect`? With
