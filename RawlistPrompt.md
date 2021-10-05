@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 A list prompt with automatic number shortcut applied.
 
 Each choice will have a number prepend in front of it. You can use this number
