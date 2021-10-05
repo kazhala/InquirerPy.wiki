@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 This page documents the param and usage of the `prompt` function.
 Skip this page if you intend to use the alternate syntax `inquirer`.
 
