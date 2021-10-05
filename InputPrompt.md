@@ -1,3 +1,5 @@
+# This page is deprecated, documentation moved to: https://inquirerpy.readthedocs.io/
+
 An input prompt to ask user for some text values. Use `ctrl-space` to force auto-completion popup if the `completer` is present.
 
 ```python
